@@ -25,7 +25,16 @@ The boundaries between one Work and another (i.e where a new Work would be creat
 !!! example "Example"
     Planet of the apes (United States of America, 1968, Franklin J. Schaffner)  
 
-    Planet of the apes (United States of America, 2001, Tim Burton)
+    Planet of the apes (United States of America, 2001, Tim Burton)  
+
+!!! example "Example"
+    Santa (México, 1918, Luis G. Peredo)  
+
+    Santa (México, 1932, Antonio Moreno)  
+
+    Santa (México, 1943, Norman Foster)  
+
+    Santa (México, 1968, Emilio Gómez Muriel)  
 
 !!! example "Example"
     Scarface (United States of America, 1932, Howard Hawks)  
