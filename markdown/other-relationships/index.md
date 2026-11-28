@@ -29,7 +29,7 @@ Commonly-occurring relationships include:[^2]
 *Work(s) that the moving image Work is based on (e.g. moving images adapted from novels, plays, etc.)*
 
 !!! example "Example"
-    The grapes of wrath (United States of America, 1940, John Ford), based on the homonymous novel by John Steinbeck (1939).
+    The grapes of wrath (United States of America, 1940, John Ford), based on the novel of the same name by John Steinbeck (1939).
 
 *Work(s) that the moving image Work is a performance of (moving image recordings made of live stage presentations of music, plays, dance, etc.)*
 
@@ -154,7 +154,7 @@ Commonly-occurring relationships include:
     Blow-up (UK-Italy, 1966, Michelangelo Antonioni )and Blow-up censorship cuts (35mm) of the Italian theatrical release (1967).
 
 !!! example "Example"
-    Othello, Orson Welles, USA- Italy-Morocco-France, 1952 and Otello, dailies and rushes, positive silent and some with sound, 35mm, containing shots included in only a very limited extent in the first theatrical release (their title proper in Italian is: Otello).
+    Othello (United States of America, 1952) and Otello, dailies and rushes, positive silent and some with sound, 35mm, containing shots included in only a very limited extent in the first theatrical release (their title proper in Italian is: Otello). The Italian production company Scalera Film and its Scalera studios was involved in the production and some initial shooting in Italy before having to pull out after running into financial difficulties.   
 
 
 
