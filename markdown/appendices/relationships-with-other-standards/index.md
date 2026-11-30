@@ -141,6 +141,15 @@ The basic principle of transcription is an area in which archival moving image c
 
 Because, however, it is not always possible for a cataloguer to determine an original release title, guidelines are also provided for choice of the preferred title of the work when either: 1) the concept of original release title is not applicable (as in the case of unedited footage), or when 2) a cataloguer is unable, through research, to determine the original release title.
 
+<a id="sec-mapping_examples"></a>
+## Examples of EN 15907 to Library Standards
+
+Here are three examamples of mapping EN 15907 to library standards:
+
+1) "Los Olvidados" by Luis Buñuel. Example of film manifestation at Work/Manifestation/Item levels (mapping with MARC21 Bibliographic)
+2) "Pinocchio" by Guillermo del Toro. Example of digital manifestation at Work/Variant/Manifestation/Item levels (mapping with MARC21 Bibliographic)
+3) "Guten Tag, Ramón" by Jorge Ramírez Suárez. Example of mapping CEN 15907 to RDA, ISBD, FIAF-MICM, MARC)
+
 [^3]: The other two conceptual models are FRAD (Functional Requirements for Authority Data), [https://web.archive.org/web/20200907170311/https://www.ifla.org/node/7923](https://web.archive.org/web/20200907170311/https://www.ifla.org/node/7923) and FRSAD Functional Requirements for Subject Authority Data, [https://web.archive.org/web/20200726052520/https://www.ifla.org/node/1297](https://web.archive.org/web/20200726052520/https://www.ifla.org/node/1297).
 [^4]: FRBR Final Reports, p. 3.
 [^5]: RDA 0.0 and 0.1, p. 0-1.
