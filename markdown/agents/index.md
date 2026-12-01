@@ -87,7 +87,8 @@ Having these identification factors are important for both public users or resea
 Agent(s) may also have relationships to an instance of a specific [Event](../events/index.md) or of an “Other” relationship in connection with the Work, Variant, Manifestation or Item, e.g. cinema of a premiere screening, film classification body, film laboratory, etc. 
 
 
-A more in depth look at Agents, especially within an RDA/LRM context can be found here [ADD LINK TO CIRCE'S PAPER AND DIAGRAMS - yET TO BE UPLOADED ONTO CDC WEBSITE SECTION]
+A more in depth look at Agents, especially within an RDA/LRM context can be found in the thesis of Circe Sánchez.[^3]
 
 [^1]: EN 15907, 5.1 Agent, or relevant parts in RDA/LRM Agent entity and subtypes.
 [^2]: For recording the attributes of Agents (e.g. first name, last name, nationality, etc.), refer to authoritative sources such as AACR2, applicable RDA chapters for recording attributes of Persons, Families, and Corporate Bodies(see RDA 2.20.7.3). Functional requirements for authority data: a conceptual model (Patton, Glenn E. 2009. Functional requirements for authority data: a conceptual model. München: K.G. Saur), or tools such as the Virtual International Authority File (VIAF) (viaf.org), Library of Congress Linked Data Service (id.loc.gov), Getty Union List of Artists Names (ULAN),  BnF (France), GND (Germany), Bnelab (Spain), the [Library of Congress Name Authority File](https://id.loc.gov/authorities/names.html), or International Standard Name Identifier (ISNI). It is also recommended where possible to register key Agents with any of the aforementioned authority bodies if they are not already included.
+[^3]: Sánchez González, C. I. (2025). Available [online](https://tesiunamdocumentos.dgb.unam.mx/ptd2025/jul_sep/0876651/Index.html).
