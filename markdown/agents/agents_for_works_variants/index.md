@@ -77,7 +77,7 @@ Creative head of the animation department on an animated film, television show, 
 <a id="sec-colourist_colorist"></a>
 ### Colourist/Colorist
 
-A post-production specialist who analyses the color balance, brightness, and/or density of the camera negative and modifies all three during printing either to achieve a specific effect (as requested by the Director and Cinematographer), or simply to generate a print that is consistent and balanced.  
+A post-production specialist who analyses the color balance, brightness, and/or density of the camera negative and modifies all three during printing either to achieve a specific effect (as requested by the Director and Cinematographer), or simply to generate a print that is consistent and balanced. Also sometimes known as Colour Grader/Color Grader or Colour Timer/Color Timer.  
 
 
 
