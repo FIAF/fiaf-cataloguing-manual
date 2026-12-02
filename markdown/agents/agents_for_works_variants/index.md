@@ -74,6 +74,13 @@ Professional for overseeing all musical aspects of a film, television show, comm
 ### Animation Director
 Creative head of the animation department on an animated film, television show, or video game. While a project will still have an overall film director, the animation director is responsible and the artistic and technical execution of all things related to the animation.
 
+<a id="sec-colourist_colorist"></a>
+### Colourist/Colorist
+
+A post-production specialist who analyses the color balance, brightness, and/or density of the camera negative and modifies all three during printing either to achieve a specific effect (as requested by the Director and Cinematographer), or simply to generate a print that is consistent and balanced.  
+
+
+
 <a id="sec-assistent_director"></a>
 ### Assistant Director
 Logistical manager and organiser on a film or television set, not a creative director. The assistant director is the director's "right hand" and severs as the primary liason between the director and cast and crew. Their role is to handle the pratical day-to-day operations so that the director can focus on the creative vision.
