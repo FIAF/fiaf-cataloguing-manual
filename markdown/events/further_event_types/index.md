@@ -226,6 +226,9 @@ Preservation/Restoration Event information consists of the following sub-element
 - Preservation/Restoration type  
 - Preservation/Restoration date
     
+Because most contemporary preservation or restoration activities happen in the digital space it is worth consulting PREMIS[^20] [PREservation Metadata: Implementation Strategies], the leading model for recording digital preservation metadata around objects and activities, which includes several aspects which are highly relevant and useful. The model treats "Events" as distinct entities, with their own identifiers and attributes (rather than just being inferred from other metadata fields), including explicit metadata around actions performed by staff, organisation or software. There is also the capacity to record incoming and outgoing materials for any given event, for example a 35mm film component [input] for preservation scanning [event] which results in DPX and WAV files [output].
+
+While PREMIS was originally intended for digital components, there is precedent for institutions extending it to include analogue components and activities[^21], and it is a robust and comprehensive model to follow or adopt rather than creating equivalent cataloguing structures from scratch. 
 
 **Preservation/Restoration type**
 
@@ -515,4 +518,6 @@ Information describing the condition of the item in greater detail. In many case
 [^3]: Adapted from EN 15907 6.11 Production Event, p. 20  
 [^4]: EN 15907 6.15 IPR Registration, pp. 23-24  
 [^5]: There is no designated separate Restoration Event in EN 15907, and as there can often be an overlap in the types of activity associated with both preservation and restoration, we extended the definition given in the 2016 FIAF Manual.  
-[^6]: EN 15907, 6.13 Decision event, pp. 26-27  
+[^6]: EN 15907, 6.13 Decision event, pp. 26-27
+[^20]: [PREMIS offical homepage](https://www.loc.gov/standards/premis/).
+[^21]: [Example from meemoo of an 8mm film scanning event, including PREMIS-coded attributes of the source film item.](https://github.com/viaacode/sip-examples/blob/main/2.1/film_standard_mkv/uuid-2746e598-75cd-47b5-9a3e-8df18e98bb95/metadata/preservation/premis.xml)
