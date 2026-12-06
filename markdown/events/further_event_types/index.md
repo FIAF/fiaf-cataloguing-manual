@@ -224,7 +224,15 @@ Or
 <center><object data="/diagrams/presrest_event.drawio.svg" type="image/svg+xml" width="100%"></object></center>
 
 
-This includes statements about past or future treatments scheduled for the item.  If desired and if applicable, record one or more general types of past or future treatment activities (e.g. "added leaders", "cleaned ultrasonically", "tears repair", etc.). Selection should be made from a controlled list of values. See also [Item Chapter](../../items/elements_of_a_moving_image_item/index.md#sec-item_copy_condition_base_emulsion_film_and_video).
+In some systems, a distinction is made between two types of activity, and Preservation/Restoration Events are then added to either an Item or a Manifestation depending on which, e.g. 
+
+•	Analogue preservation activities, such as conservation treatment, as well as preservation digitisation - in a Preservation Event related at the Item level.  
+•	Subsequent digital preservation and restoration activities - in either a Preservation or Restoration Event related at the Manifestation level.  
+
+[Insert Possible further added diagram illustrating the use of Preservation Events, as a way of making the relationships and processes easier to understand - to be done by Ela]
+
+
+The Preservation Event can include statements about past or future treatments scheduled for the item.  If desired and if applicable, record one or more general types of past or future treatment activities (e.g. "added leaders", "cleaned ultrasonically", "tears repair", etc.). Selection should be made from a controlled list of values. See also [Item Chapter](../../items/elements_of_a_moving_image_item/index.md#sec-item_copy_condition_base_emulsion_film_and_video).
 
 A Restoration Event can go beyond a mere treatment. For a more comprehensive discussion on restoration and examples to help with decisions on whether a restoration constitutes a new Variant, Manifestation or Item, see the chapter [Restoration](../../restorations/index.md).
 
