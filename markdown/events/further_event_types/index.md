@@ -217,7 +217,11 @@ Record all the existing relationships of a Preservation/Restoration Event, if th
 
 Typically a Preservation Event is related to the Item which is treated. However, depending on the structure of an institution’s systems and practice it could relate to either the Manifestation or the Item, or mixtures of both, depending on the specific workflow processes involved. Thus, for example:
 
+<center><object data="/diagrams/presres2.drawio.svg" type="image/svg+xml" width="100%"></object></center>
 
+Or
+
+<center><object data="/diagrams/presres.drawio.svg" type="image/svg+xml" width="100%"></object></center>
 
 
 This includes statements about past or future treatments scheduled for the item.  If desired and if applicable, record one or more general types of past or future treatment activities (e.g. "added leaders", "cleaned ultrasonically", "tears repair", etc.). Selection should be made from a controlled list of values. See also [Item Chapter](../../items/elements_of_a_moving_image_item/index.md#sec-item_copy_condition_base_emulsion_film_and_video).
