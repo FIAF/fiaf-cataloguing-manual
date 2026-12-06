@@ -2,7 +2,7 @@
 
 
 !!! abstract "Definition" 
-A moving image restoration is "the process of compensating for loss, damage and degradation by returning a work of art, an image or artefact to close to it's original content"[^1]. 
+    A moving image restoration is "the process of compensating for loss, damage and degradation by returning a work of art,      an image or artefact to close to it's original content"[^1].  
 
 It is the complex process of returning a moving image to a known, earlier state that is as faithful as possible to its original release, respecting its authenticity, historical integrity, and the creators' intentions. It involves research, technical repair of physical damage, and the removal of time-based deterioration using both analogue and digital technologies.
 
@@ -14,7 +14,7 @@ Assess whether a restoration presents an existing version or introduces changes 
 
 Cataloguing for Restoration projects usually involves two core aspects:
 
-•	The creation of new records; particularly Variants, Manifestations, and Items, and occasionally Works 
+•	The creation of new records; particularly Variants, Manifestations, and Items, and very occasionally Works 
 
 •	The enhancing and updating of existing records to improve data
 
@@ -49,7 +49,7 @@ Or where different copies of the same restored version are acquired:
 <center><object data="/diagrams/resjaws3.drawio.svg" type="image/svg+xml" width="100%"></object></center>  
 
 
-In systems with fewer descriptive levels, restoration materials may be described together in a record titled, for example, “Film title [Restoration Production Materials]”, with a reference or relationship to the film’s description. Such a record groups materials associated with the restoration project; its creation does not, by itself, mean that the restored film constitutes a new Work. Identify the individual materials and their relationships as the system permits. See also [Titles and structuring for production materials](../titles/production_materials/index.md).
+In systems with fewer descriptive or hierarchical levels, restoration materials may be described together in a record titled, for example, “Film title [Restoration Production Materials]”, with a reference or relationship to the film’s description. Such a record groups materials associated with the restoration project; its creation does not, by itself, mean that the restored film constitutes a new Work. Identify the individual materials and their relationships as the system permits. See also [Titles and structuring for production materials](../titles/production_materials/index.md).
 
 Distinguish reconstructing an existing version from creating a new editorial realisation. Restoring newly found scenes or an earlier ending may substantially change the version previously available without establishing a new Work. Document the evidence for the reconstruction and any uncertainty. A new editorial realisation may warrant a Variant; it does not automatically constitute a new Work. Apply the boundary guidance when assessing the result, rather than deciding from the extent of the differences alone.
 
