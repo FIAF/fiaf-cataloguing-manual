@@ -178,6 +178,18 @@ A designation of how the Item is used, such as for preservation or for access, a
 
 Where local status terms such as Master or Viewing are used, make clear that they express the institution’s current designation of the Item, not necessarily its original intended function. Define their local meanings; these designations may overlap and should not be assumed to be synonyms.
 
+<a id="sec-item_access"></a>
+### Item Access
+
+A statement on the level of access or access restrictions to the Item permitted to members of the public and other stakeholders
+
+- Restricted access to preserved film
+- Videotape can be requested for access
+- Condition of film print prohibits projection. Digitisation may be possible on request
+- Material requires inspection to determine preservation or access status
+- Access to film print is subject to clearance
+- Digital file can be accessed on request  
+
 <a id="sec-sound"></a>
 ### Sound
 Indicate whether the Item includes recorded sound. For a digital object comprising related files, describe the object as a whole; sound may be carried within an audiovisual file or in separate associated audio files.
