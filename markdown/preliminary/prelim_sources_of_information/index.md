@@ -74,6 +74,6 @@ In instances where Primary source data relating to on-screen titles and credits,
 [^6]: RDA 2.2.4 Other Sources of Information
 [^7]: RDA 2.2.4 Other Sources of Information
 [^8]: RDA 2.2.4 Other Sources of Information
-[^9]: For further information see article Cataloguing from Secondary Sources by Olwen Terris, Journal of Film Preservation. Issue 57. December 1998. p.28-32. [ADD LINK]
+[^9]: For further information see article Cataloguing from Secondary Sources by Olwen Terris. Journal of Film Preservation. Issue 57. December 1998. p.28-32. <https://www.calameo.com/fiaf/read/0009185406615a2035e89>
 [^10]: See the name note on the [BFI record for Richard Greene](https://collections-search.bfi.org.uk/web/Details/People/177651)  
 [^11]: https://steigerlegal.ch/2024/02/11/transkription-ai-ki-whisper-halluzinationen/
