@@ -147,7 +147,7 @@ SÁNCHEZ, González, C. I. (2025). Modelo para la metadescripción de recursos d
 
 TECH 3293. EBUCore metadata set (EBUCore) [online]. Specification v. 1.6. Geneva: EBU, June 2015 [viewed 2016-04-04]. 40 p. Available in PDF from: [https://tech.ebu.ch/docs/tech/tech3293.pdf](https://tech.ebu.ch/docs/tech/tech3293.pdf)
 
-TERRIS, Olwen. 
+TERRIS, Olwen. 'There was this Film about… The Case for the Shotlist'. Journal of Film Preservation. Issue 56. June 1998. pp.54-57. <https://www.calameo.com/fiaf/read/000918540175dd7f1457e> 
 
 TERRIS, Olwen. 'What You Don't See and Don't Hear': Subject Indexing Moving Images'. Journal of Film Preservation. Issue 62. 2001. pp.40-43. <https://www.calameo.com/fiaf/read/000918540204282278bf4>
 
