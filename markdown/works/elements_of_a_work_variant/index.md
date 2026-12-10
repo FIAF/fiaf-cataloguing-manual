@@ -208,7 +208,7 @@ b) Retain the old geo-political countries which relate to or are given in the fi
 
 c) Where countries have attained independence from former empires, multinational states or unions, earlier films made by production companies/studios in the same geographical areas of the countries concerned may be culturally and linguistically a part of their heritage, or there is a need or desire for an institution to identify such films distinct from those in other areas of the same empire or union. e.g. Ukraine. Thus, Ukraine could be added as an additional country to films made during the times it was part of the Russian Empire or USSR. In that case add Ukraine as an additional country, preferably as an ISO code ([https://www.iso.org/obp/ui/#iso:code:3166:UA](https://www.iso.org/obp/ui/#iso:code:3166:UA)). Under ISO this technically pertains to the country post-1991, with use of the Soviet Union/USSR before then. Under LC/MARC though, country Ukraine “covers both the Ukrainian SSR (1917-Aug.24 1991) and the newly independent Ukraine (25 Aug. 1991- )”. [It should be noted that 1917 is historically inaccurate: The Ukrainian SSR was established only in 1919].
 
-d) Alternatively create a country for the Ukrainian SSR, Georgian SSR, Armenian SSR, etc. and apply those as additional production countries. Sometimes these Soviet Socialist Republics (SSRs) existed independently until joining together to form the USSR in 1922, and it may be relevant to just use these as production country for any films made between 1918 and 1922. However, there are no ISO codes for separate Soviet Socialist republics except for Byelorussian SSR. [^200]
+d) Alternatively create a country for the Ukrainian SSR, Georgian SSR, Armenian SSR, etc. and apply those as additional production countries. Sometimes these Soviet Socialist Republics (SSRs) existed independently until joining together to form the USSR in 1922, and it may be relevant to just use these as production country for any films made between 1918 and 1922. However, there are no ISO codes for separate Soviet Socialist republics except for Byelorussian SSR. [^6]
 
 e) Combinations of any of the above.
 
@@ -217,7 +217,7 @@ It remains the policy decision of an institution to choose a preferred name for 
 <a id="sec-year_date_of_reference"></a>
 ## Year/Date of Reference
 A year or fuller date (e.g., day/month/year) is essential to identifying a moving image Work.
-A common use of year/date is chronological ordering of lists of Works.[^6] 
+A common use of year/date is chronological ordering of lists of Works.[^7] 
 As explained below, these guidelines recommend, where possible, applying two qualifiers to a Date element: Date Type, and Date Precision.
 
 There is no primary or “preferred” year or date except within the context of the type of Work.
@@ -244,7 +244,7 @@ For a list of initial terms, see [Event Type](../../events/event_types/index.md#
 For Works the date is typically related to events such as its creation, availability (i.e. publication, release, distribution, broadcast or transmission) or registration (e.g. for copyright or intellectual property purposes), or bestowal of an award. 
 
 More than one year or date may be associated with a Work.
-For example, in the case of a Work comprising segments produced in different years (for example, a home movie); list the years, if known, e.g., 1955, 1956, 1959.[^7]
+For example, in the case of a Work comprising segments produced in different years (for example, a home movie); list the years, if known, e.g., 1955, 1956, 1959.[^8]
 
 Similarly, a Work may have a production date of 1962, a copyright date of December 1963, and a first release date of January 1964.
 Apply the Date Type qualifier to clarify the purpose of each date.
@@ -262,7 +262,7 @@ Date Precision: Approximate
 
 An institution may choose to use a precision qualifier for imprecise dates.
 
-If ISO formatting and/or the Date Precision qualifier are not applied, then use consistent terms and formatting to note date approximations.[^8]:
+If ISO formatting and/or the Date Precision qualifier are not applied, then use consistent terms and formatting to note date approximations.[^9]:
 
 *One year or the other*
 
@@ -367,7 +367,7 @@ A value of “original” can be added to the Language element here to indicate 
 Language term and usage included on a Work record should only pertain to the original language in which the moving image was conceived and first made. Any subsequent other dubbed or subtitled versions should be reflected in an associated Variant and/or Manifestation.
 
 <a id="sec-content_description"></a>
-## Content description (synopses, shotlists, etc)[^9]
+## Content description (synopses, shotlists, etc)[^11]
 Write a concise, objective, non-critical summary of the content of the moving image Work.
 Content descriptions can be synposes, brief TV guide-like one sentence description, shotlists, etc. There can be more than one type of content description in the record, e.g. it is possible to have both a shotlist and a synopsis.
 
@@ -375,7 +375,7 @@ The content description should be written in a style that is easy to read.
 It should not include technical terms, abbreviations, or allusions significant to a specialist audience, unless necessary.
 Avoid slang expressions and colloquialisms fashionable at the time of writing,and, where several cataloguers are viewing independently, they should, ideally, try to achieve a common written style.
 Descriptions should be objective and not include subjective commentary on the quality of the content.
-If acceptable summaries are already available in secondary sources, cataloguers may use these, instead of taking the time to prepare summaries of their own. If using summaries exactly as written, put the summary in quotes and note the source of the summary.[^11]
+If acceptable summaries are already available in secondary sources, cataloguers may use these, instead of taking the time to prepare summaries of their own. If using summaries exactly as written, put the summary in quotes and note the source of the summary.[^12]
 
 Where a database uses keyword searching as an access point, then the cataloguer needs to consider what relevant words would be good to include in the descriptive text from the perspective of user searching and discovery.
 
@@ -387,7 +387,7 @@ For systems depending on keyword searching rather than using subject terms, syno
 !!! example "Example" 
     Donald Graham, millionaire ex-convict, plans revenge on society figure John Cabin Brand, whom he blames for the death of his daughter.
 
-A content description may also be a shotlist or listing of the contents of an aggregate Work (see [Aggregates (Compilations, Multi-component productions)](../../aggregates/types_of_moving_image_aggregates/index.md#sec-collection_aggregates)). Shotlists are the ideal content description to have or aim to have, particularly for non-fiction moving images, but it is recognised that resources and accessibility mean this is not always possible or practical for an archive or institution.[^12]
+A content description may also be a shotlist or listing of the contents of an aggregate Work (see [Aggregates (Compilations, Multi-component productions)](../../aggregates/types_of_moving_image_aggregates/index.md#sec-collection_aggregates)). Shotlists are the ideal content description to have or aim to have, particularly for non-fiction moving images, but it is recognised that resources and accessibility mean this is not always possible or practical for an archive or institution.[^13] [^14]
 
 A shotlist consists of detailed shot by shot, scene by scene, descriptions of the content along with references to camera  angles or other types of shot, e.g. CU (close-up), MS (medium shot), AS (aerial shot), pans, cut to, zooms, L-R (left to right), etc. and also to precise timings or time points in the footage where these shots/scenes or camera angles occur, either in minutes or feet/metres.
 Terminologies and abbreviations used should be film industry standard camera shots and movements ones, and it is also good practice to define any acronym the first time that it is used within a shot list to aid clarity for users accessing the record.
@@ -455,11 +455,11 @@ The content description can be based on a viewing of the work, accompanying docu
 
 For unedited Works, where time and resources permit, each scene should be summarised.
 If there are shots of particular significance or interest – of, for example, prominent people or places – these should be recorded.
-Otherwise a general description of scenes and sequences will suffice[^13].
+Otherwise a general description of scenes and sequences will suffice[^15].
 
 <a id="sec-content_description_type"></a>
 ### Content Description Type
-Include a qualifying keyword or otherwise denote the type of summary (e.g. Synopsis, Shotlist, Review).[^14]
+Include a qualifying keyword or otherwise denote the type of summary (e.g. Synopsis, Shotlist, Review).[^16]
 
 <a id="sec-subject_genre_form_terms"></a>
 ## Subject/Genre/Form Terms
@@ -635,7 +635,7 @@ When considering the assigning of subject terms to a moving image Work record th
 
 EN15744 advocates that all Works should have at least one subject term as a minimum.
 
-But it is up to each institution to decide the depth and level of subject indexing, and whether it catalogues according to the principle of capturing just what is seen, or just what it is about. The ideal is to have both elements and capture what is seen onscreen as well as what the images are about conceptually.  
+But it is up to each institution to decide the depth and level of subject indexing, and whether it catalogues according to the principle of capturing just what is seen, or just what it is about. The ideal is to have both elements and capture what is seen onscreen as well as what the images are about conceptually. [^17] 
 
 Decisions will depend on resources, technologies, an institution’s requirements and user needs, etc.  Some may choose to apply different levels and balances of these two **of** and **about** elements depending on whether the moving image is fiction or non-fiction. Footage libraries, for example, may be more likely to concentrate on **of** elements, but other archives may prefer to focus on **about** subjects. 
 
@@ -671,7 +671,7 @@ Actual filming locations data can be added in a different field (in the EN 15907
 
 <a id="sec-notes"></a>
 ## Notes
-Notes for moving image Works are annotations providing additional information or clarification relating specifically to Works/Variants attributes and relationships.[^15] See [Cataloguer’s Notes](../../appendices/cataloguers-notes/index.md).
+Notes for moving image Works are annotations providing additional information or clarification relating specifically to Works/Variants attributes and relationships.[^18] See [Cataloguer’s Notes](../../appendices/cataloguers-notes/index.md).
 
 <a id="sec-history"></a>
 ## History
@@ -697,7 +697,7 @@ Information on the provenance of the specific Items in an archive’s collection
 
 <a id="sec-censorship_history"></a>
 ### Censorship History
-Document information related to the censorship history of a Work, including:[^16]
+Document information related to the censorship history of a Work, including:[^19]
 
 - Any events in which a Manifestation/Item of a Work/Variant was evaluated by a censorship body or an accredited rating agency.
 
@@ -751,17 +751,19 @@ Any other relevant information or clarifications pertaining to the Work.
 [^2]: The certification of “Italian nationality” is provided by the law/decree 2004, n. 28, part. 5 (but already provided in the former law 1213/1965). 
 According to the 2004 law, the biggest part of the cast and crew, the locations, and the technical facilities have to be Italian, and 30% of the budget has to be spent in Italy. There is a number of exceptions for artistic reasons and in case of co-productions.
 [^3]: The first of these was the formula followed by the British Film Institute. BFI CID Stylistics Manual – 2nd Edition. A.8.1., which subsequently changed to using a country of reference ordering based more on the on-screen ordering of production companies. CID Cataloguing Manual|Moving Image Catalogue (revised 2022). F.4 and F.4.1.
-[^4]: https://www.iso.org/iso-3166-country-codes.html
+[^4]: <https://www.iso.org/iso-3166-country-codes.html>
 [^5]: ISO 3166-3 Codes for the representation of names of countries and their subdivisions -- Part 3: Code for formerly used names of countries, is available for purchase as a PDF on the ISO website: [http://www.iso.org/iso/home/store/catalogue_tc/catalogue_detail.htm?csnumber=2130](http://www.iso.org/iso/home/store/catalogue_tc/catalogue_detail.htm?csnumber=2130)
-[^200]: SSRs were often officially formed on different dates between 1918 and the 1930s, and there were also often subsequent boundary changes between them. For further exploration of this see ADD LINK TO CDC FIAF website Ukraine document if latter has been enhanced with additional details
-[^6]: EN 15907, 6.6 Year of Reference, p. 20
-[^7]: Irish Film Archive, p. 13.
-[^8]: FIAF Cataloguing Rules for Film Archives (1991), 3.5.4, p. 64
-[^9]: Adapted from YCR, 1.2.16 Summary of genre, form, and subject matter of work, p. 38.
+[^6]: SSRs were often officially formed on different dates between 1918 and the 1930s, and there were also often subsequent boundary changes between them. For further exploration of this see ADD LINK TO CDC FIAF website Ukraine document if latter has been enhanced with additional details
+[^7]: EN 15907, 6.6 Year of Reference, p.20
+[^8]: Irish Film Archive, p.13.
+[^9]: FIAF Cataloguing Rules for Film Archives (1991), 3.5.4, p.64
 [^10]: The indication of “original” values at the Manifestation level follows EN 15907 attributes of a Manifestation, pp. 10-11
-[^11]: FIAF Cataloguing Rules for Film Archives (1991) 7.2.12. Summary
-[^12]: FIAF Cataloguing Rules for Film Archives (1991) 7.2.16. Contents
-[^13]: Irish Film Archive, p. 23.
-[^14]: EN 15907, 6.17.3 Elements, Description type, p. 30.
-[^15]: Based on RDA 2.20.1.Basic Instructions on Making Notes on Manifestations or Items  
-[^16]: EN 15907, 6.13 Decision event, pp. 26-27.
+[^11]: Adapted from YCR, 1.2.16 Summary of genre, form, and subject matter of work, p.38.
+[^12]: FIAF Cataloguing Rules for Film Archives (1991) 7.2.12. Summary
+[^13]: FIAF Cataloguing Rules for Film Archives (1991) 7.2.16. Contents
+[^14]: See article 'There was this Film about… The Case for the Shotlist', by Olwen Terris. Journal of Film Preservation. Issue 56. June 1998. pp.54-57. <https://www.calameo.com/fiaf/read/000918540175dd7f1457e> 
+[^15]: Irish Film Archive, p.23.
+[^16]: EN 15907, 6.17.3 Elements, Description type, p.30.
+[^17] : For further information on subject indexing in cataloguing see article 'What You Don't See and Don't Hear': Subject Indexing Moving Images, by Olwen Terris. Journal of Film Preservation. Issue 62. 2001. pp.40-43. <https://www.calameo.com/fiaf/read/000918540204282278bf4>
+[^18]: Based on RDA 2.20.1.Basic Instructions on Making Notes on Manifestations or Items  
+[^19]: EN 15907, 6.13 Decision event, pp.26-27.
