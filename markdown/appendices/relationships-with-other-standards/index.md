@@ -79,9 +79,11 @@ The use of the term “variant” is not a mere substitute for the term “expre
 
 <a id="sec-definitions_of_the_manifestation_and_item_entities"></a>
 ## Definitions of the Manifestation and Item Entities
-A Manifestation is the embodiment of a Work/Variant and includes all the analogue or digital forms that are derived from a Work/Variant and bear common characteristics with respect to shared intellectual content and physical format. It may be whole or incomplete or a fragment.
+A Manifestation is the embodiment of a moving image Work or Variant in analogue or digital form. It may be whole, incomplete, or a fragment.
 
-An Item is the physical product of a Manifestation of a Work or Variant, i.e. the physical copy of a Work or Variant. It may be whole or incomplete or a fragment. In the case of purely digital media, an Item is defined as the availability of the computer file, irrespective of the number of backup copies that may exist[^17].
+For a particular release, common characteristics of content and technical format can provide a reference for the associated Items. The manual also accommodates varied production materials grouped under a Pre-Release Manifestation and, according to institutional policy, derivatives associated with the same Manifestation as their sources. Association does not imply that every Item has identical content, extent, function, or technical format. See [Moving Image Manifestations](../../manifestations/index.md#sec-moving_image_manifestations) for the scope of these relationships and the application of Manifestation-level characteristics.
+
+An Item is a particular physical or digital object associated with a Manifestation of a Work or Variant. It may comprise one or more components and may be whole, incomplete, or a fragment. A digital Item may comprise a single file or a related group of files managed and described as a unit. Backup copies maintained for that object represent the same digital object, rather than additional Items. This develops the single-file wording in EN 15907 to accommodate multi-file digital objects.[^17] See [Moving Image Items](../../items/index.md#sec-moving_image_items) for guidance on digital objects and Item-part descriptions in different cataloguing systems.
 
 <a id="sec-boundaries_between_entities"></a>
 ## Boundaries between entities
@@ -138,6 +140,15 @@ To find, identify, select, and acquire: [^24]
 The basic principle of transcription is an area in which archival moving image cataloguing frequently deviates from traditional library cataloguing. Whereas traditional library cataloguers typically transcribe descriptive data directly from the physical item, this is not always the case in archival moving image cataloguing. Because of this, earlier moving image cataloguing rules and standards (FIAF, AMIM) have suggested the term “preferred” rather than “chief” source of filmographic information for representing moving images. The importance of reflecting the original details of a moving image work is a primary principle of organisation for moving image archives. This underlies another practice of moving image cataloguing, which was also recommended in the 1991 FIAF Rules, namely choosing the original release title in country of origin as the preferred title for a work. Other titles (e.g., translated titles, re-release or reissue titles, titles on the item or accompanying material, etc.), are recorded at the appropriate entity level, or designated as belonging to the appropriate entity, and linking mechanisms from other titles to the original release title should be utilised.
 
 Because, however, it is not always possible for a cataloguer to determine an original release title, guidelines are also provided for choice of the preferred title of the work when either: 1) the concept of original release title is not applicable (as in the case of unedited footage), or when 2) a cataloguer is unable, through research, to determine the original release title.
+
+<a id="sec-mapping_examples"></a>
+## Examples of EN 15907 to Library Standards
+
+Here are three examamples of mapping EN 15907 to library standards, created by Circe Sánchez:
+
+1) ["Los Olvidados"](/files/Los olvidados (Film-WMI-EnglishMetadata).xlsx) by Luis Buñuel. Example of film manifestation at Work/Manifestation/Item levels (mapping with MARC21 Bibliographic)    
+2) ["Pinocchio"](/files/Mapping of CEN 15907 to library standards (RDA, ISBD, FIAF-MICM, MARC) by Circe Sanchez (FIAF CDC).xlsx) by Guillermo del Toro. Example of digital manifestation at Work/Variant/Manifestation/Item levels (mapping with MARC21 Bibliographic)    
+3) ["Guten Tag, Ramón"](/files/Pinocchio (Digital-Variant-EnglishMetadata).xlsx) by Jorge Ramírez Suárez. Example of mapping CEN 15907 to RDA, ISBD, FIAF-MICM, MARC)
 
 [^3]: The other two conceptual models are FRAD (Functional Requirements for Authority Data), [https://web.archive.org/web/20200907170311/https://www.ifla.org/node/7923](https://web.archive.org/web/20200907170311/https://www.ifla.org/node/7923) and FRSAD Functional Requirements for Subject Authority Data, [https://web.archive.org/web/20200726052520/https://www.ifla.org/node/1297](https://web.archive.org/web/20200726052520/https://www.ifla.org/node/1297).
 [^4]: FRBR Final Reports, p. 3.

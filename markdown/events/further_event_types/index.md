@@ -57,6 +57,31 @@ If known and considered of relevance, record the name of the event that the publ
 
 If known and considered of relevance, record the specific restrictions for accessing the content (e.g. press-screening only, airplanes only, etc.).
 
+!!! example "Example" 
+    Submarine (United Kingdom/United States, 2010. Richard Ayoade)  
+    Event 1    
+    Premiere   
+    2010-09-12  
+    Canada. Toronto. 35th Toronto Film Festival  
+    Event 2  
+    Premiere  
+    2011-03-13  
+    Wales. Swansea. Taliesin Arts Centre 
+
+!!! example "Example"  
+    Maintenant ils peuvent venir (Let them come) (Algeria/France, 2015)  
+    Festival screening  
+    c. October 2016  
+    Tunisia. Tunis. 27th Carthage Film Festival    
+
+!!! example "Example"  
+    The White Ribbon (Germany, 2009. Michael Haneke) (English subtitled version of Das Weiße Band - Eine Deutsche Kindergeschichte)  
+    Distribution  
+    2010-03-15  
+    United Kingdom  
+    DVD distribution and availability of the film in German with English subtitles.  
+    
+
 <a id="sec-awards_or_nominations"></a>
 ## Award(s) or Nomination(s)[^2]
 
@@ -91,6 +116,22 @@ The name of the award or trophy, possibly including a numeric designation (e.g. 
 **Achievement**
 
 A phrase describing a specific achievement for which the award was given, if not for the Work, Variant or Manifestation in total.
+
+!!! example "Example"  
+    Quartier Mozart (Cameroon, 1992. Jean-Pierre Bekolo)      
+    Montreal World Film Festival, 1992  
+    Special mention - Montréal First Film Prize (Jury distinction awarded for notable debut feature films)  
+
+!!! example "Example"  
+    Søndagsengler (The Other side of Sunday) (Norway, 1996. Berit Nesheim)  
+    69th Academy Awards, 1997  
+    Nominated - Best International Feature Film    
+
+!!! example "Example"  
+    Mandabi (Senegal, 1968. Ousmane Sembène)    
+    29th Venice International Film Festival, 1968      
+    Winner - Special Jury Prize      
+
 
 <a id="sec-production"></a>
 ## Production[^3]
@@ -133,7 +174,26 @@ The year/date or time-span during which the event took place. Dates should be fo
 
 **Event details**
 
-Any further information about the event either in plain textual form, or as an instance of a data type from another schema
+Any further information about the event either in plain textual form, or as an instance of a data type from another schema  
+
+!!! example "Example"    
+    Concursante (Spain, 2006. Rodrigo Cortés)  
+    Production Event  
+    Location: Madrid. Region: Spain         
+    Location: Galicia. Region: Spain  
+    Date start: 2005-11-10  Date end: 2005-12-21  
+    Shooting dates  
+
+!!! example "Example"  
+    Brideshead Revisited (United Kingdom/United States of America/Italy/Morocco, 2008. Julian Jarrold)  
+    Location shooting. 2007/06-04 to 2007/08/20  
+    Location:  
+    Oxford (England)   
+    London (England)   
+    Venice (Italy)     
+    Bahia Palace, Marrakech (Morocco)    
+    Castle Howard, North Yorkshire (England)       
+   
 
 <a id="sec-values_rights_copyright_ipr_registration"></a>
 ## Rights/Copyright/IPR Registration[^4]
@@ -145,7 +205,7 @@ A Preservation/Restoration Event is associated with a new Variant, Manifestation
 
 This includes statements about past or future treatments scheduled for the item.  If desired and if applicable, record one or more general types of past or future treatment activities (e.g. "added leaders", "cleaned ultrasonically", "tears repair", etc.). Selection should be made from a controlled list of values. See also [Item Chapter](../../items/elements_of_a_moving_image_item/index.md#sec-item_copy_condition_base_emulsion_film_and_video).
 
-A useful collection of technical metadata on digital Items as well as data collected during digitisation, can be found [here](https://docs.google.com/spreadsheets/d/1cm4KBG_e-bdMppKOcYsFTck7vv5rJDwRI9z0RYX5bNM/edit?gid=646006523#gid=646006523). This spreadsheet was created by a Task Force in the CDC, headed by Elzbieta Wysocka.
+A useful collection of technical metadata on digital Items as well as data collected during digitisation, can be found [here](https://docs.google.com/spreadsheets/d/1cm4KBG_e-bdMppKOcYsFTck7vv5rJDwRI9z0RYX5bNM/edit?gid=646006523#gid=646006523). This spreadsheet was created by the Restorations Task Force of the FIAF Cataloguing & Documentation Commission, headed by Elzbieta Wysocka.
 
 A Preservation/Restoration Event has as typical Agent(s) the institution(s) or individual professionals that make preservation decisions. Selection should be made from a controlled list of values. See [Agents](../../agents/index.md).
 
@@ -166,6 +226,9 @@ Preservation/Restoration Event information consists of the following sub-element
 - Preservation/Restoration type  
 - Preservation/Restoration date
     
+Because most contemporary preservation or restoration activities happen in the digital space, it is worth consulting PREMIS[^20] [PREservation Metadata: Implementation Strategies]. This is the leading model for recording digital preservation metadata around objects and activities, and includes several aspects which are highly relevant and useful. The model treats "Events" as distinct entities, with their own identifiers and attributes (rather than just being inferred from other metadata fields) including explicit metadata around actions performed by staff, organisation or software. There is also the capacity to record incoming and outgoing materials for any given event, for example a 35mm film component [input] for preservation scanning [event] which results in DPX and WAV files [output].
+
+While PREMIS was originally intended for digital components, there is precedent for institutions extending it to include analogue components and activities[^21], and it is a robust and comprehensive model to follow or adopt rather than creating equivalent cataloguing structures from scratch. 
 
 **Preservation/Restoration type**
 
@@ -245,21 +308,34 @@ Record in Arabic numerals the number issued by the agency as a unique identifier
 
 Record the outcome of the act of rating or censorship.
 
-!!! example "Example"
-    Film: Jaws ((USA, 1975)
-    Decision type: Classification
-    Date: 1975-06-12
-    Region: United Kingdom
-    Number:
-    Verdict: A [Advisory - contains content that might be unsuitable for younger children]
+!!! example "Example"    
+    Film: Jaws (USA, 1975)  
+    Decision type: Rating  
+    Date: 1975-06-12  
+    Region: United Kingdom  
+    Number: None  
+    Verdict: A (Advisory - contains content that might be unsuitable for younger children)  
 
-[INSERT ILLUSTRATIVE EXAMPLES HERE FROM A COUPLE OF DIFFERENT COUNTRIES]
+!!! example "Example"  
+    Film: Viva Riva! (Democratic Republic of Congo, 2010. Djo Tunda Wa Mung)    
+    Decision type: Revision  
+    Date: 2010   
+    Region: Democratic Republic of Congo  
+    Verdict: Authorized with Restrictions; Adult/Restricted  
+
+!!! example "Example"  
+    Film: จันดารา ปฐมบท (Jan Dara Pathom-bot) (Thailand, 2012. M.L. Pundhevanop Dheuwakal)  
+    Decision type: Censorship  
+    Date: 2012  
+    Region: Thailand  
+    Verdict: 18+ (for theatrical); 20+ (for Uncut disc version)      
+  
 
 <a id="sec-manufacture"></a>
 ## Manufacture
-A Manufacture Event represents a “common” event within which the embodiment of a Manifestation occurs, owing to the instances of a number of physical items that bear the same characteristics.
+A Manufacture Event describes the technical production of physical or digital embodiments of a Manifestation, for example through film printing, telecine, video copying, digitisation, or mastering. It may describe a production process shared by a number of Items.
 
-Therefore, the manufacture event of a moving image Manifestation corresponds to the activity within which it was fixed on a physical carrier, through particular technical processes such as film printing, telecine, video copying, digitisation, mastering, etc., or where it is saved to an “immaterial” medium, such as a digital file. Please note that this is different to the manufacture of the physical stock or video tape brand. For the specific stock/brand on which an Item has been manufactured see [Stock](../../items/elements_of_a_moving_image_item/index.md#sec-stock).
+This is distinct from the manufacture of the physical film stock, tape, or other storage medium. For information about the recording medium of a particular Item, see [Stock](../../items/elements_of_a_moving_image_item/index.md#sec-stock).
 
 
 A Manufacture Event may be associated with instances of Agent, e.g. a laboratory that prints all the copies for a theatrical distribution or a studio that masters the DVDs for a home video publication.
@@ -301,7 +377,7 @@ If known and considered of relevance, record the name of the city or smaller geo
 <a id="sec-acquisition"></a>
 ## Acquisition
 
-Acquisition is the process of getting physical custody and a legal transfer of title (ownership) of an object or collection (such as through a gift, purchase, or transfer).
+Acquisition is the process of obtaining physical custody and a legal transfer of title (ownership) of an object or collection (such as through a gift, purchase, or transfer).
 
 An Acquisition Event may be associated with instances of Agent in the role of e.g. the institution or a person or set of persons in charge of acquisitions for the institution, etc. and may also be associated with instances of [Other Relationships](../../other-relationships/other_relationships_for_works_variants_manifestations_items/index.md#sec-work_variant_other_relationship_types).
 
@@ -317,7 +393,7 @@ An Acquisition Event information consists of the following sub-elements:
 
 **Acquisition type**
 
-Describes the means by which the Item was acquired. Select from a controlled list of terms, for e.g.
+Describes the means by which the Item was acquired. Select from a controlled list of terms, for example:
 
 - Donation
 - Legal deposit
@@ -329,7 +405,7 @@ Describes the means by which the Item was acquired. Select from a controlled lis
 **Acquisition date**
 
 The date on which the Item was physically, or contractually, acquired. 
-Using this ‘entry date’ can be problematic, as items can arrive onsite before agreement is signed, or can arrive without any form of signature or indeed knowledge that it is in transit i.e. receipt of an unsolicited deposit. Therefore it is recommended to use the signature date.
+Using this ‘entry date’ can be problematic, as items can arrive onsite before an agreement is signed, or can arrive without any form of signature or indeed knowledge that it is in transit i.e. receipt of an unsolicited deposit. Therefore it is recommended to use the signature date.
 This date is distinct from an Accession date, which should be entered only once any required assessment has been completed, and the Item has been formally added to the inventory of the collection. (Dates should be formatted according to ISO 8601 or some other recognised standard.)
 
 **Acquisition source**
@@ -347,11 +423,11 @@ Information describing the acquisition of the Item in greater detail.
 <a id="sec-accession"></a>
 ## Accession
 
-Accessioning is the formal, legal act of officially accepting those acquired items into the permanent collection in accordance with an organization's collecting policy. This commits the institution to long-term preservation, care, and intellectual control. 
+Accessioning is the formal, legal act of officially accepting those acquired items into the permanent collection in accordance with an organisation's collecting policy. This commits the institution to long-term preservation, care, and intellectual control. 
 
 **Accession number**
 
-Usually an accession Number, which is unique to a collection, is given to a collection. Some systems automatically generate a unique accession number as some as a new accession record is created. This can be helpful as it covers all the items within the collection as a group, with individual reference numbers added for each title at the cataloguing stage.
+Usually an accession Number, which is unique, is given to a collection. Some systems automatically generate a unique accession number as soon as a new accession record is created. This can be helpful as it covers all the items within the collection as a group, with individual reference numbers added for each title at the cataloguing stage.
 
 **Accession date**
 
@@ -405,11 +481,11 @@ This qualifies the De-acquisition type, giving the specific reason for removal, 
 
 **Removal/transfer date**  
 
-The date on which the Item was physically removed from an institution's collection.
+The date on which the item was physically removed from an institution's collection.
 
 <a id="sec-inspection"></a>
 ## Inspection
-The inspection of a particular Item for the purposes of assessing and recording the condition or treatment of the Item. This frequently ties in with a Preservation or Restoration of the Item.
+The inspection of a particular item for the purposes of assessing and recording the condition or treatment of theiItem. This frequently ties in with a Preservation or Restoration of the item.
 
 An Inspection Event may be associated with instances of Agent in the role of e.g. inventory archivist, lab technician, projectionist, etc.
 
@@ -435,11 +511,13 @@ The date or time span in which the inspection activity was performed. (Dates sho
 
 **Inspection detail**
 
-Information describing the condition of the Item in greater detail. In many cases there will be fields embedded in Item records that relate to condition and different inspections. See [Item Condition](../../items/elements_of_a_moving_image_item/index.md#sec-access_conditions)
+Information describing the condition of the item in greater detail. In many cases there will be fields embedded in Item records that relate to condition and different inspections. See [Item Condition](../../items/elements_of_a_moving_image_item/index.md#sec-access_conditions)
 
 [^1]: EN 15907, 6.11.3. Publication Type, p.22. "The type of exhibition event (eg. Premiere, Cinema release, Festival screening, Broadcast, etc) or the type of publication (eg. Paperback book with DVD, etc.) if not evident from the type of the associated Manifestation."  
 [^2]: EN 15907, 6.12 Award, pp. 25-26.  
 [^3]: Adapted from EN 15907 6.11 Production Event, p. 20  
 [^4]: EN 15907 6.15 IPR Registration, pp. 23-24  
-[^5]: There is no designated separate Restoration Event in EN 15907, and as there can often be an overlap in the types of activity associated with both preservation and restoration, we extended the definition in the 2016 FIAF Manual.  
-[^6]: EN 15907, 6.13 Decision event, pp. 26-27  
+[^5]: There is no designated separate Restoration Event in EN 15907, and as there can often be an overlap in the types of activity associated with both preservation and restoration, we extended the definition given in the 2016 FIAF Manual.  
+[^6]: EN 15907, 6.13 Decision event, pp. 26-27
+[^20]: [PREMIS offical homepage](https://www.loc.gov/standards/premis/).
+[^21]: [Example from meemoo of an 8mm film scanning event, including PREMIS-coded attributes of the source film item.](https://github.com/viaacode/sip-examples/blob/main/2.1/film_standard_mkv/uuid-2746e598-75cd-47b5-9a3e-8df18e98bb95/metadata/preservation/premis.xml)

@@ -61,7 +61,8 @@
 /* ------------------------------------------------------------------- base */
 
 html {
-  font-family: "Brown", "Noto Color Emoji", "Noto Emoji", sans-serif;
+  /* Let the platform supply emoji fallback so Pango uses Brown for spaces and digits. */
+  font-family: "Brown", sans-serif;
   font-size: 9pt;
   font-weight: 400;
   line-height: 1.42;
@@ -90,8 +91,9 @@ hr { border: 0; border-top: 0.4pt solid var(--rule); margin: 4mm 0; }
   text-align: left;
   hyphens: manual;
 }
-.cover .cover-org { font-weight: 300; font-size: 8.5pt; line-height: 1.5; margin: 0 0 70mm; }
-.cover .book-title { font-size: 26pt; line-height: 1.12; font-weight: 700; margin: 0 0 6mm; }
+.cover .cover-org { font-weight: 300; font-size: 8.5pt; line-height: 1.5; margin: 0 0 9mm; }
+.cover .cover-art { display: block; width: 100%; max-width: 145mm; height: auto; margin: 0 0 9mm; }
+.cover .book-title { max-width: 145mm; font-size: 26pt; line-height: 1.12; font-weight: 700; margin: 0 0 6mm; }
 .cover .cover-edition { font-size: 12pt; font-weight: 300; }
 
 .title-page { page: bare; break-before: right; padding-top: 55mm; text-align: left; hyphens: manual; }
@@ -180,6 +182,7 @@ a.xref::after {
   font-size: 8.5pt;
   text-align: left;
   hyphens: manual;
+  overflow-wrap: anywhere;
 }
 .admonition-title, details > summary {
   display: block;
@@ -207,6 +210,7 @@ table {
   line-height: 1.3;
   text-align: left;
   hyphens: auto;
+  overflow-wrap: anywhere;
 }
 th, td { border: 0.4pt solid #9a9a9a; padding: 1mm 1.4mm; vertical-align: top; }
 th { background: var(--table-head); font-weight: 700; }

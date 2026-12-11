@@ -1,3 +1,4 @@
 -r ../requirements.txt
 weasyprint==70.0
 beautifulsoup4==4.15.0
+pypdf==7.3.1

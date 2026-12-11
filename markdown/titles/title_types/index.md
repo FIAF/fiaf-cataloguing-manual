@@ -103,7 +103,7 @@ Specify in a note or dedicated field if the title proper is not determinable or 
 
 Ascertaining the Title Proper of Items differs from ascertaining those for Works, Variants and Manifestations in that what is on or affixed to the Item or physical copy itself takes precedence.
 
-The title of an Item may differ, either slightly or wholly, from the title of the Manifestation and/or Work/Variant to which it is linked hierarchically.
+The title of an Item may differ, either slightly or wholly, from the title of the Manifestation and/or Work/Variant to which it is linked hierarchically or associatively.
 In particular, where an incomplete physical product of the Manifestation has been acquired (see [Analytics/Components of identified newsreels/cinemagazines](../../titles/series_serials/index.md#sec-analytics_components_of_identified_newsreels_cinemagazines)).
 
 If it is not possible to establish a title from either the Item or its container then secondary sources or a supplied/devised title can be used.
@@ -160,7 +160,7 @@ Abridge other title information only if this can be done without essential loss 
 If other title information is clearly of very minor importance, for example a newsreel slogan, or it is an avant-titre which grammatically cannot follow the title proper, place it in a note.[^14]
 
 !!! example "Example"
-    CBS news special. Challenge in the coal mines : (other title information) men against their union
+    CBS news special. Challenge in the coal mines : (*other title information*) men against their union
 
 But (without separation into “title proper” and “other title information”):
 
@@ -260,14 +260,15 @@ Where this involves transcription between scripts, use an appropriate standard f
 When a title is an international co-production, or is produced in a bi- or multi-lingual country of origin, and is released simultaneously under separate titles in the languages of the country of origin or countries of co-production as well as in other languages, record all the parallel titles in the languages of the countries of co-production and in the language of the copy the institution holds, if it is in an additional language.
 
 If it cannot be determined whether the Work was released simultaneously or the release order cannot be determined, the cataloguer should select one of the qualifying titles in accordance with a consistent policy (for example from a list of languages in the institution’s preferred order, or by reference to an authoritative source.) [^25]
-Such lists will normally give preference to the languages most familiar to researchers in the country of the archive. For example, the standard list for archival moving image cataloguing in the United States is:  
-- 1. U.S. title (if an American company is involved in the production).  
-- 2. U.K. title (if a British company is involved in the production).  
-- 3. Other English language title (if an English language speaking country is involved in the production).  
-- 4. French title (if a French company is involved in the production).  
-- 5. German title (if a German-speaking country is involved in the production).  
-- 6. Other Romance language title (if these language companies are involved in the production).  
-- 7. Other Germanic language title (if these language companies are involved in the production).  
+Such lists will normally give preference to the languages most familiar to researchers in the country of the archive. For example, the standard list for archival moving image cataloguing in the United States is: 
+
+1. U.S. title (if an American company is involved in the production).  
+2. U.K. title (if a British company is involved in the production).  
+3. Other English language title (if an English language speaking country is involved in the production).    
+4. French title (if a French company is involved in the production).  
+5. German title (if a German-speaking country is involved in the production).  
+6. Other Romance language title (if these language companies are involved in the production).    
+7. Other Germanic language title (if these language companies are involved in the production).  
 
 Historically, parallel titles have been placed within the title field itself, following the preferred title and an equal sign to represent the title frame (i.e., the fact that both titles appear onscreen).
 These guidelines recommend the use of separate fields that distinguish between the preferred title and any subsequent parallel title(s) but if this is not possible, the older approach is acceptable.
@@ -293,7 +294,7 @@ For parallel titles of a Manifestation distributed in distinct geographical regi
 
 (For the treatment of the geographical names, see Getty Thesaurus of Geographic Names (TGN), or some other recognised standard.)
 
-[^1]: FIAF Cataloguing Rules, p. xiii
+[^1]: FIAF Cataloguing Rules (1991), p. xiii
 [^2]: For simplicity’s sake, this table does not present sub-types of Title Types, i.e., sub-types of Alternative and Supplied/Devised titles. Suggested sub-types and definitions can be found under the headings for the primary Title Types.
 [^3]: Term “Identifying title” corresponds with EN 15907. This is the equivalent of “Uniform title” in FRBR and “Preferred title” in RDA.
 [^4]: OLAC TF, Part 3a, p. 5.
@@ -302,20 +303,21 @@ For parallel titles of a Manifestation distributed in distinct geographical regi
 [^7]: YCR, 1.1.2.3 Unique identifiers for works identified by title, pp. 21-22
 [^8]: In this FRBR-based context, the title of a moving image Manifestation corresponds strictly to the traditionally ISBD concept of “title proper”. Vice versa, in the previous FIAF Rules the title proper was defined as “the title of the original release in the country the origin”, which, in a FRBR-based approach, corresponds to the “preferred title” of a Moving Image Work.
 [^9]: Item Title Types and definitions taken from BFI CID Stylistics Manual. 2nd Edition. May 2012
-[^10]: Adapted from FIAF, 1.4. Other title information, p. 25.
-[^11]: FIAF glossary and FIAF 1992, 1.4: “Other title information: a word or phrase, or a group of characters appearing in conjunction with, and subordinate to, the title proper of the item. Other title information also occurs in conjunction with and subordinate to: parallel titles, variations of the title proper, episode titles, contents titles, titles of series, or of subseries. Other title information qualifies, explains or completes that title to which it applies, or is indicative of the character, contents, etc. of the item or the Works contained in it, or is indicative of the motive for, or the occasion of, the item’s production. The term includes subtitles and avant-tîtres.” Differently, in the RDA glossary and RDA 2.3.4: “Other title information is information that appears in conjunction with, and is subordinate to, the title proper of a resource. It may include any phrase appearing in conjunction with the title proper that is indicative of the character, content, etc. of the resource or the motives for, or occasion of, its production of publication. Other title information includes subtitles, avant-titres, etc., but does not include variations on the title proper such as spine titles, sleeve titles, etc. (see 2.3.6 ) or designations and/or names of parts, sections, or supplements (see 2.3.1.7 ).”
-[^12]: FIAF, 1.4.1.1, 1.4.1.2., 1.4.1.3., pp. 25-26.
-[^13]: FIAF, 1.4.2, p. 26.
-[^14]: Based on FIAF 1.4.2
+[^10]: Adapted from FIAF Cataloguing Rules (1991), 1.4. Other title information, p. 25.
+[^11]: FIAF glossary and FIAF Cataloguing Rules (1991), 1.4: “Other title information: a word or phrase, or a group of characters appearing in conjunction with, and subordinate to, the title proper of the item. Other title information also occurs in conjunction with and subordinate to: parallel titles, variations of the title proper, episode titles, contents titles, titles of series, or of subseries. Other title information qualifies, explains or completes that title to which it applies, or is indicative of the character, contents, etc. of the item or the Works contained in it, or is indicative of the motive for, or the occasion of, the item’s production. The term includes subtitles and avant-tîtres.” 
+Differently, in the RDA glossary and RDA 2.3.4: “Other title information is information that appears in conjunction with, and is subordinate to, the title proper of a resource. It may include any phrase appearing in conjunction with the title proper that is indicative of the character, content, etc. of the resource or the motives for, or occasion of, its production of publication. Other title information includes subtitles, avant-titres, etc., but does not include variations on the title proper such as spine titles, sleeve titles, etc. (see 2.3.6 ) or designations and/or names of parts, sections, or supplements (see 2.3.1.7 ).”
+[^12]: FIAF Cataloguing Rules (1991), 1.4.1.1, 1.4.1.2., 1.4.1.3., pp. 25-26.
+[^13]: FIAF Cataloguing Rules (1991), 1.4.2, p. 26.
+[^14]: Based on FIAF Cataloguing Rules (1991), 1.4.2
 [^15]: Adapted from YCR, 1.3 Work access, p. 39
 [^16]: The definition is based on the explanation of the “Variant title” title given in RDA (glossary and 2.3.6), but in this case, to avoid confusion with the “Variant” entity, the term “Alternative” has been adopted. The main reference and reason for this choice is the FIAF Glossary where “Alternative title” is in parallel with the RDA “Variant title” and practically with the same meaning: FIAF Glossary, 2008 revision, A 1.12 “Alternative Title, Alternative title. Any title by which a film is known other than the Original Title”.
-[^17]: Based on FIAF 1.3.
-[^18]: Based on FIAF 1.3.
-[^19]: Based on FIAF 1.3.
-[^20]: Based on FIAF 1.3.
-[^21]: Based on FIAF 1.3.
+[^17]: Based on FIAF Cataloguing Rules (1991), 1.3.
+[^18]: Based on FIAF Cataloguing Rules (1991), 1.3.
+[^19]: Based on FIAF Cataloguing Rules (1991), 1.3.
+[^20]: Based on FIAF Cataloguing Rules (1991), 1.3.
+[^21]: Based on FIAF Cataloguing Rules (1991), 1.3.
 [^22]: Based on RDA 2.3.6.
 [^23]: CID Stylistics Manual – 2nd edition. BFI. 2011.
-[^24]: FIAF, 1.3. Parallel title, p. 22.
-[^25]: FIAF, 1.3.4., pp. 23-24.
-[^26]: Differences between FIAF 1992 and RDA: FIAF expands the concept of Parallel title to any title qualifying as an original but not used as a title proper (the attempt was to include as many alternative titles as possible), but gives to the archives the responsibility to decide whether to enter them in the appropriate area or in the Notes area. RDA makes a distinction among the different characteristics of a title and considers the parallel title strictly as “the title proper in another language or script”. In this context the RDA approach has been considered more appropriate.
+[^24]: FIAF Cataloguing Rules (1991), 1.3. Parallel title, p. 22.
+[^25]: FIAF Cataloguing Rules (1991), 1.3.4., pp. 23-24.
+[^26]: Differences between FIAF 1991 and RDA: FIAF expands the concept of Parallel title to any title qualifying as an original but not used as a title proper (the attempt was to include as many alternative titles as possible), but gives to the archives the responsibility to decide whether to enter them in the appropriate area or in the Notes area. RDA makes a distinction among the different characteristics of a title and considers the parallel title strictly as “the title proper in another language or script”. In this context the RDA approach has been considered more appropriate.

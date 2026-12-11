@@ -143,6 +143,8 @@ ROSENBAUM, Jonathan – THOMAS, François. Dossier Mr. Arkadin. In: Cineteca del
 
 ROSS, Thelma – BALZER, Detlev – MCCONNACHIE, Stephen. The EN 15907 moving image metadata schema standard and its role in a DAM infrastructure. In: Journal of Digital Media Management. ISSN 2047-1300, 2013, vol. 2, no. 3, pp. 251-262.
 
+SÁNCHEZ, González, C. I. (2025). Modelo para la metadescripción de recursos de imágenes en movimiento: a partir de los cinco estándares para la organización de la información (Tesis de maestría). Universidad Nacional Autónoma de México. Posgrado en Bibliotecología y Estudios de la Información. Available in PDF from: [https://tesiunamdocumentos.dgb.unam.mx/ptd2025/jul_sep/0876651/Index.html](https://tesiunamdocumentos.dgb.unam.mx/ptd2025/jul_sep/0876651/Index.html).
+
 TECH 3293. EBUCore metadata set (EBUCore) [online]. Specification v. 1.6. Geneva: EBU, June 2015 [viewed 2016-04-04]. 40 p. Available in PDF from: [https://tech.ebu.ch/docs/tech/tech3293.pdf](https://tech.ebu.ch/docs/tech/tech3293.pdf)
 
 UCLA FILM & TELEVISION ARCHIVE. UCLA Film & Television Archive Cataloging Procedure Manual--Voyager [online]. Last modified: March 6, 2007 [viewed 2026-11-03]. Available from: [https://emarket.cinema.ucla.edu/CPMVoyager/CPMV00TofC.html](https://emarket.cinema.ucla.edu/CPMVoyager/CPMV00TofC.html)

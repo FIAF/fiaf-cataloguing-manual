@@ -74,6 +74,13 @@ Professional for overseeing all musical aspects of a film, television show, comm
 ### Animation Director
 Creative head of the animation department on an animated film, television show, or video game. While a project will still have an overall film director, the animation director is responsible and the artistic and technical execution of all things related to the animation.
 
+<a id="sec-colourist_colorist"></a>
+### Colourist/Colorist
+
+A post-production specialist who analyses the color balance, brightness, and/or density of the camera negative and modifies all three during printing either to achieve a specific effect (as requested by the Director and Cinematographer), or simply to generate a print that is consistent and balanced. Also sometimes known as Colour Grader/Color Grader or Colour Timer/Color Timer.  
+
+
+
 <a id="sec-assistent_director"></a>
 ### Assistant Director
 Logistical manager and organiser on a film or television set, not a creative director. The assistant director is the director's "right hand" and severs as the primary liason between the director and cast and crew. Their role is to handle the pratical day-to-day operations so that the director can focus on the creative vision.
@@ -114,11 +121,11 @@ It is a company dedicated to the creation of films, television programmes and ot
 
 <a id="sec-musical_composer"></a>
 ### Musical Composer
-TO BE ADDED
+The creator and composer of original music especially created for and used in a moving image.
 
 <a id="sec-author"></a>
-### Author (e.g. original literary author on which the Work was adapted or based)
-TO BE ADDED
+### Author 
+The original literary author on which the script or screenplay was adapted or based.  
 
 
 Several of these tie in with [important information needed for establishing rights and copyright](../../rights/rights_in_work_and_variant/index.md#sec-recommended_properties_for_Moving_Image_Works_and_Variants), namely Director(s), Producer(s), Production Company(ies), Scriptwriter(s), Author (e.g. original literary author on which the Work was adapted or based), Music Composer, Performers (e.g. cast).
@@ -184,7 +191,7 @@ If Agents are added as index points rather than listed or described in order of 
 
 The same stylistics and display regarding Agents as cast or credits and Agent activity can also be used in non-relational databases or card catalogues and paper systems. In the latter, institutions may wish to consider including birth and death dates alongside names for clearer identification, e.g.
 
-<center><object data="/images/Screenshot_excel_agentseg.png" width="100%"></object></center>
+<center><object data="/images/Screenshot_excel_agentseg.png" width="110%"></object></center>
 
 <a id="sec-uncredited_agents_and_agent_activity"></a>
 ## Uncredited Agents and Agent activity
@@ -201,7 +208,7 @@ or
 
 !!! example "Example"
     The Ladykillers (United Kingdom, 1955)
-    <center><object data="/images/Screenshot_uncreditedeg9.png" width="70%"></object></center>
+    <center><object data="/images/Screenshot_uncreditedeg9.png" width="60%"></object></center>
 
 
 
@@ -232,7 +239,7 @@ or
 
 !!! example "Example"
     The Ladykillers (United Kingdom, 1955)  
-    <center><object data="/images/Screenshot_uncreditedcast1.png" width="70%"></object></center>
+    <center><object data="/images/Screenshot_uncreditedcast1.png" width="60%"></object></center>
 
 
 
