@@ -5,13 +5,12 @@ section numbering, admonitions, footnotes and anchors are exactly what the
 website shows. Pipeline:
 
 1. ``mkdocs build`` into a temporary directory (or reuse ``--site-dir``).
-2. Rasterise the draw.io diagrams with headless Chromium. Their labels are
-   HTML inside ``<foreignObject>``, which only browsers render; non-browser
-   engines show "Text is not SVG - cannot display". PNGs are cached by content
-   hash in ``pdf/.cache/``.
+2. Print the draw.io SVGs with headless Chromium, which renders HTML labels
+   inside ``<foreignObject>``. The individual PDFs are cached by content hash.
 3. Join the pages in ``nav:`` order into one HTML document, rewriting links
    and ids so they stay unique, and turning footnotes into page-bottom notes.
-4. Lay out with WeasyPrint using ``pdf/print.css`` (CSS Paged Media).
+4. Lay out with WeasyPrint using ``pdf/print.css`` (CSS Paged Media), then place
+   the browser-rendered diagrams into their reserved spaces in the PDF.
 
 This is a standalone script, not a MkDocs plugin, so it only depends on the
 generated HTML.
@@ -21,8 +20,6 @@ Notes:
   Links to other pages are reported and unwrapped.
 - Every id is prefixed per page, because ``sec-`` anchors repeat across pages
   (e.g. Work and Variant both define ``sec-country_of_reference``).
-- Diagrams are rasterised because a PDF -> SVG vector round trip was tried
-  and left black boxes behind draw.io shadows and misplaced glyphs.
 
 Usage:
     python pdf/build_pdf.py                    # 168x240 mm book
@@ -44,15 +41,17 @@ import subprocess
 import sys
 import tempfile
 from dataclasses import dataclass
+from io import BytesIO
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 
 import yaml
 from bs4 import BeautifulSoup, Comment, NavigableString
+from pypdf import PdfReader, PdfWriter
 
 ROOT = Path(__file__).resolve().parent.parent
 PDF_DIR = ROOT / "pdf"
-CACHE_DIR = PDF_DIR / ".cache" / "diagrams"
+CACHE_DIR = PDF_DIR / ".cache" / "vector-diagrams"
 DEFAULT_OUT = PDF_DIR / "out" / "fiaf-cataloguing-manual.pdf"
 
 TITLE = "The FIAF Moving Image Cataloguing Manual"
@@ -66,9 +65,8 @@ FRONT_MATTER_GROUPS = {"Dedication", "Acknowledgements"}
 # The site home page is not in nav; in print it becomes the preface.
 PREFACE = ("Preface", "index.md")
 
-# Device scale for diagram rasters. Diagrams are ~600 CSS px wide and print
-# at ~125 mm, so 3x gives roughly 360 dpi.
-DIAGRAM_SCALE = 3
+# Preserve the intrinsic layout dimensions used by the earlier 3× captures.
+DIAGRAM_LAYOUT_SCALE = 3
 
 PAPER = {
     # 2016 edition trim size
@@ -165,56 +163,100 @@ def svg_size(svg: Path) -> tuple[int, int]:
     return round(float(w.group(1))), round(float(h.group(1)))
 
 
-def rasterise(svg: Path, chromium: str) -> Path:
-    digest = hashlib.sha256(svg.read_bytes() + f"@{DIAGRAM_SCALE}".encode()).hexdigest()[:16]
-    out = CACHE_DIR / f"{svg.stem}.{digest}.png"
+@dataclass(frozen=True)
+class Diagram:
+    svg: Path
+    pdf: Path
+    width: int
+    height: int
+
+    @property
+    def placeholder_url(self) -> str:
+        svg = (
+            '<svg xmlns="http://www.w3.org/2000/svg"'
+            f' width="{self.width * DIAGRAM_LAYOUT_SCALE}"'
+            f' height="{self.height * DIAGRAM_LAYOUT_SCALE}"/>'
+        )
+        return "data:image/svg+xml," + quote(svg)
+
+
+def print_diagram(svg: Path, chromium: str) -> Diagram:
+    width, height = svg_size(svg)
+    digest = hashlib.sha256(svg.read_bytes() + b"chromium-pdf-v1").hexdigest()[:16]
+    out = CACHE_DIR / f"{svg.stem}.{digest}.pdf"
+    diagram = Diagram(svg, out, width, height)
     if out.exists():
-        return out
-    w, h = svg_size(svg)
-    with tempfile.TemporaryDirectory() as td:
+        return diagram
+    with tempfile.TemporaryDirectory(dir=CACHE_DIR) as td:
         wrapper = Path(td) / "wrap.html"
         wrapper.write_text(
-            "<!doctype html><style>html,body{margin:0;background:#fff}"
-            f"img{{display:block;width:{w}px;height:{h}px}}</style>"
+            '<!doctype html><meta charset="utf-8"><style>'
+            f"@page{{size:{width}px {height}px;margin:0}}"
+            "html,body{margin:0;background:#fff;color-scheme:light;print-color-adjust:exact}"
+            f"img{{display:block;width:{width}px;height:{height}px}}</style>"
             f'<img src="{svg.resolve().as_uri()}">'
         )
-        tmp_png = Path(td) / "out.png"
+        tmp_pdf = Path(td) / "diagram.pdf"
         subprocess.run(
             [
                 chromium,
                 "--headless",
                 "--no-sandbox",
                 "--disable-gpu",
-                "--hide-scrollbars",
+                "--no-pdf-header-footer",
                 f"--user-data-dir={Path(td) / 'profile'}",
-                f"--force-device-scale-factor={DIAGRAM_SCALE}",
-                f"--window-size={w},{h}",
-                f"--screenshot={tmp_png}",
+                f"--print-to-pdf={tmp_pdf}",
                 wrapper.as_uri(),
             ],
             check=True,
             capture_output=True,
             timeout=120,
         )
-        if not tmp_png.exists():
-            raise RuntimeError(f"Chromium produced no image for {svg.name}")
-        shutil.move(tmp_png, out)
-    return out
+        if not tmp_pdf.exists() or len(PdfReader(tmp_pdf).pages) != 1:
+            raise RuntimeError(f"Chromium did not produce a one-page PDF for {svg.name}")
+        tmp_pdf.replace(out)
+    return diagram
 
 
-def rasterise_all(svgs: list[Path], chromium: str) -> dict[str, Path]:
+def print_diagrams(svgs: list[Path], chromium: str) -> dict[str, Diagram]:
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    result: dict[str, Path] = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        futures = {pool.submit(rasterise, s, chromium): s for s in svgs}
-        for fut in concurrent.futures.as_completed(futures):
-            result[futures[fut].name] = fut.result()
-    # drop stale cache entries
-    keep = set(result.values())
-    for f in CACHE_DIR.glob("*.png"):
-        if f not in keep:
-            f.unlink()
-    return result
+        diagrams = pool.map(lambda svg: print_diagram(svg, chromium), svgs)
+        return {diagram.svg.name: diagram for diagram in diagrams}
+
+
+def write_pdf_with_diagrams(document, slots: dict[str, Diagram], output: Path) -> None:
+    if not slots:
+        document.write_pdf(output)
+        return
+
+    writer = PdfWriter(clone_from=BytesIO(document.write_pdf()))
+    source_pages = {diagram: PdfReader(diagram.pdf).pages[0] for diagram in set(slots.values())}
+    remaining = set(slots)
+    for index, page in enumerate(document.pages):
+        diagram_ids = page.anchors.keys() & slots.keys()
+        for anchor in sorted(diagram_ids):
+            left, top, right, bottom = page.anchors[anchor]
+            source = source_pages[slots[anchor]]
+            # WeasyPrint reports top-down CSS pixels. PDF uses bottom-up points.
+            points_per_pixel = 72 / 96
+            transform = (
+                (right - left) * points_per_pixel / float(source.mediabox.width),
+                0,
+                0,
+                (bottom - top) * points_per_pixel / float(source.mediabox.height),
+                left * points_per_pixel,
+                (page.height - bottom) * points_per_pixel,
+            )
+            writer.pages[index].merge_transformed_page(source, transform)
+            remaining.discard(anchor)
+        if diagram_ids:
+            writer.pages[index].compress_content_streams()
+
+    if remaining:
+        names = ", ".join(sorted({slots[anchor].svg.name for anchor in remaining}))
+        raise RuntimeError(f"No layout position found for diagrams: {names}")
+    writer.write(output)
 
 
 # --------------------------------------------------------------------------
@@ -250,10 +292,11 @@ def heading_number(text: str) -> str | None:
 
 
 class Assembler:
-    def __init__(self, pages: list[Page], site: Path, diagrams: dict[str, Path]):
+    def __init__(self, pages: list[Page], site: Path, diagrams: dict[str, Diagram]):
         self.pages = pages
         self.site = site
         self.diagrams = diagrams
+        self.diagram_slots: dict[str, Diagram] = {}
         self.url2key = {p.url: p.key for p in pages}
         self.report = Report([])
 
@@ -344,8 +387,11 @@ class Assembler:
                 continue
             path = posixpath.normpath(posixpath.join(page.url, src)).lstrip("/")
             name = Path(path).name
-            if name in self.diagrams:
-                img["src"] = self.diagrams[name].as_uri()
+            if diagram := self.diagrams.get(name):
+                slot = img.get("id") or f"print-diagram-{len(self.diagram_slots)}"
+                img["id"] = slot
+                img["src"] = diagram.svg.as_uri()
+                self.diagram_slots[slot] = diagram
             else:
                 img["src"] = (self.site / path).as_uri()
 
@@ -424,6 +470,8 @@ class Assembler:
   <p class="cover-org">Fédération internationale des archives du film<br>
   International Federation of Film Archives<br>
   Federación Internacional de Archivos Fílmicos</p>
+  <img class="cover-art" src="{(PDF_DIR / 'cover-spiral.jpg').as_uri()}"
+       alt="Five photographs of tape decks, film reels, servers and other archive equipment arranged in a spiral">
   <h1 class="book-title">{TITLE}</h1>
   <p class="cover-edition">{EDITION}</p>
 </section>
@@ -436,6 +484,8 @@ class Assembler:
   <p>{TITLE}, {EDITION.lower()}.</p>
   <p>Published by the {PUBLISHER}, {year}.</p>
   <p>Licensed under {LICENSE}.</p>
+  <p>Cover photographs of the J. Paul Getty Jr. Conservation Centre, BFI National Archive,
+  Berkhamsted © James Cumpsty 2016, courtesy of BFI.</p>
   <p>The online edition is available at <span class="url-inline">https://fiaf.github.io/fiaf-cataloguing-manual/</span>.
   This PDF is generated from the same source.</p>
   <p class="build">{version}</p>
@@ -484,16 +534,16 @@ def main(argv: list[str] | None = None) -> int:
     args = ap.parse_args(argv)
 
     # imported late: slow, and needs Pango
-    from weasyprint import CSS, HTML
+    from weasyprint import CSS, HTML, URLFetcher
     from weasyprint.text.fonts import FontConfiguration
 
     pages = load_nav()
     svgs = sorted((ROOT / "markdown" / "diagrams").glob("*.svg"))
     chromium = find_chromium(args.chromium)
-    diagrams: dict[str, Path] = {}
+    diagrams: dict[str, Diagram] = {}
     if chromium:
-        log(f"Rendering {len(svgs)} diagrams with {chromium} (cached in {CACHE_DIR.relative_to(ROOT)}) ...")
-        diagrams = rasterise_all(svgs, chromium)
+        log(f"Printing {len(svgs)} diagrams with {chromium} (cached in {CACHE_DIR.relative_to(ROOT)}) ...")
+        diagrams = print_diagrams(svgs, chromium)
     elif args.allow_svg_fallback:
         log("WARNING: Chromium not found; diagrams will render without labels.")
     else:
@@ -519,17 +569,26 @@ def main(argv: list[str] | None = None) -> int:
 
     log(f"Laying out PDF ({args.paper}) ...")
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    # @font-face rules only load when the same FontConfiguration is passed to
-    # the stylesheet and to write_pdf.
+    # Keep the real SVG URLs in the HTML export and reserve blank spaces only
+    # when paginating the print edition.
+    placeholders = {
+        diagram.svg.as_uri(): diagram.placeholder_url
+        for diagram in set(assembler.diagram_slots.values())
+    }
+
+    class PrintURLFetcher(URLFetcher):
+        def fetch(self, url, headers=None):
+            return super().fetch(placeholders.get(url, url), headers=headers)
+
     fonts = FontConfiguration()
-    HTML(string=html, base_url=str(ROOT)).write_pdf(
-        args.output,
+    document = HTML(string=html, base_url=str(ROOT), url_fetcher=PrintURLFetcher()).render(
         stylesheets=[
             CSS(filename=str(PDF_DIR / "print.css"), font_config=fonts),
             CSS(string=PAPER[args.paper], font_config=fonts),
         ],
         font_config=fonts,
     )
+    write_pdf_with_diagrams(document, assembler.diagram_slots, args.output)
     log(f"Wrote {args.output.relative_to(ROOT) if args.output.is_relative_to(ROOT) else args.output}")
     return 0
 
