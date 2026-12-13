@@ -231,6 +231,10 @@ In some systems, a distinction is made between two types of activity, and Preser
 
 [Insert Possible further added diagram illustrating the use of Preservation Events, as a way of making the relationships and processes easier to understand - to be done by Ela]
 
+<center><object data="/diagrams/Screenshot 2026-12-13 232356.png" type="image/svg+xml" width="100%"></object></center>
+Screenshot 2026-12-13 232356.png
+
+
 
 The Preservation Event can include statements about past or future treatments scheduled for the item.  If desired and if applicable, record one or more general types of past or future treatment activities (e.g. "added leaders", "cleaned ultrasonically", "tears repair", etc.). Selection should be made from a controlled list of values. See also [Item Chapter](../../items/elements_of_a_moving_image_item/index.md#sec-item_copy_condition_base_emulsion_film_and_video).
 
