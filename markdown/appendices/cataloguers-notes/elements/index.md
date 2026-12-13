@@ -11,7 +11,7 @@ Some examples:[^2]
 Work:
 
 !!! example "Example"
-    Commonly known in moving image reference sources under title Mon oncle.
+    Commonly known in moving image reference sources under the title Mon oncle.
 
 !!! example "Example"
     Title from publisher’s catalogue.
