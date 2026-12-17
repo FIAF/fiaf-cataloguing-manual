@@ -27,7 +27,7 @@ Works include:
 *Moving Image realisations based on new scripts or adapted from pre-existing textual works such as novels, plays, etc.*
 
 !!! example "Example"
-    Hamlet (UK, 1948, Laurence Olivier) 
+    Hamlet (United Kingdom, 1948, Laurence Olivier) 
 
     Hamlet (United States of America, 1996, Kenneth Branagh)
 
