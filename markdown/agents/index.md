@@ -58,11 +58,17 @@ In the same way, an Agent whose life and moving image works spanned across chang
 
 Institutions should also consider relevant national or international legislation relating to holding personal data in making decisions about what data to capture, e.g. General Data Protection Regulation (GDPR), Personal Data Protection Acts (PDPA), etc.
 
-<br><center><object data="/diagrams/Agents1.drawio.svg" type="image/svg+xml" width="100%"></object></center>
+<br><center><object data="/diagrams/Agents1.drawio.svg" type="image/svg+xml" width="60%"></object></center>
 
 **Agent Relationships**
 
-Agent records may be related/linked to other Agent records, e.g. 
+Agent records may be related/linked to other Agent records
+
+<br><center><object data="/diagrams/Agents1.drawio.svg" type="image/svg+xml" width="60%"></object></center>  
+
+
+For example:
+
 
 <center><object data="/images/Screenshot_agentrecordeg1.png" width="75%"></object></center>
 
@@ -89,7 +95,7 @@ Having these identification factors are important for both public users or resea
 Agent(s) may also have relationships to an instance of a specific [Event](../events/index.md) or of an “Other” relationship in connection with the Work, Variant, Manifestation or Item, e.g. cinema of a premiere screening, film classification body, film laboratory, etc. 
 
 
-A more in depth look at Agents, especially within an RDA/LRM context can be found in the thesis of Circe Sánchez.[^3] [^4]
+A more in depth look at Agents, especially within an RDA/LRM context and looking at relationships with Events and other elements can be found in the thesis (in Spanish) of Circe Sánchez,[^3] and sections from it (in English) [^4]
 
 [^1]: EN 15907, 5.1 Agent, or relevant parts in RDA/LRM Agent entity and subtypes.
 [^2]: For recording the attributes of Agents (e.g. first name, last name, nationality, etc.), refer to authoritative sources such as AACR2, applicable RDA chapters for recording attributes of Persons, Families, and Corporate Bodies(see RDA 2.20.7.3). Functional requirements for authority data: a conceptual model (Patton, Glenn E. 2009. Functional requirements for authority data: a conceptual model. München: K.G. Saur), or tools such as the Virtual International Authority File (VIAF) (viaf.org), Library of Congress Linked Data Service (id.loc.gov), Getty Union List of Artists Names (ULAN),  BnF (France), GND (Germany), Bnelab (Spain), the [Library of Congress Name Authority File](https://id.loc.gov/authorities/names.html), or International Standard Name Identifier (ISNI). It is also recommended where possible to register key Agents with any of the aforementioned authority bodies if they are not already included.
