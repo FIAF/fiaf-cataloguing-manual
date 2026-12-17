@@ -58,6 +58,8 @@ In the same way, an Agent whose life and moving image works spanned across chang
 
 Institutions should also consider relevant national or international legislation relating to holding personal data in making decisions about what data to capture, e.g. General Data Protection Regulation (GDPR), Personal Data Protection Acts (PDPA), etc.
 
+<br><center><object data="/diagrams/Agents1.drawio.svg" type="image/svg+xml" width="100%"></object></center>
+
 **Agent Relationships**
 
 Agent records may be related/linked to other Agent records, e.g. 
