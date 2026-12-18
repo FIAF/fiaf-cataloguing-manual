@@ -1,0 +1,74 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="9Fx_t4QcUY-eEdpbAbr7">
+    <mxGraphModel dx="774" dy="497" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="d7SiDBdgs2QiQqxOAo8T-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="The Tramp&amp;nbsp;&lt;div&gt;(USA, 1915)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="d7SiDBdgs2QiQqxOAo8T-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="The Champion&lt;div&gt;(USA, 1915)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="580" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="d7SiDBdgs2QiQqxOAo8T-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad7ac;strokeColor=#b46504;" value="Chaplin Films. 1915&lt;br&gt;&lt;div&gt;(Preservation Manifestation)&lt;/div&gt;&lt;div&gt;(1972)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="460" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="d7SiDBdgs2QiQqxOAo8T-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="Reel 1 of 1" vertex="1">
+          <mxGeometry height="60" width="90" x="220" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="d7SiDBdgs2QiQqxOAo8T-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="Film can 62498" vertex="1">
+          <mxGeometry height="60" width="90" x="90" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="d7SiDBdgs2QiQqxOAo8T-10" edge="1" parent="1" source="d7SiDBdgs2QiQqxOAo8T-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.578;exitY=1.033;exitDx=0;exitDy=0;" target="d7SiDBdgs2QiQqxOAo8T-4" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0834" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="270" />
+            </Array>
+            <mxPoint x="650" y="190" as="sourcePoint" />
+            <mxPoint x="620" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d7SiDBdgs2QiQqxOAo8T-12" edge="1" parent="1" source="d7SiDBdgs2QiQqxOAo8T-2" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="d7SiDBdgs2QiQqxOAo8T-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="430" y="200" />
+              <mxPoint x="430" y="270" />
+            </Array>
+            <mxPoint x="430" y="200" as="sourcePoint" />
+            <mxPoint x="430" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d7SiDBdgs2QiQqxOAo8T-13" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="300" as="sourcePoint" />
+            <mxPoint x="540" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d7SiDBdgs2QiQqxOAo8T-14" edge="1" parent="1" source="d7SiDBdgs2QiQqxOAo8T-9" style="endArrow=classic;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;startArrow=classic;startFill=1;endFill=1;" target="d7SiDBdgs2QiQqxOAo8T-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="370" y="290" as="sourcePoint" />
+            <mxPoint x="420" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d7SiDBdgs2QiQqxOAo8T-15" edge="1" parent="1" source="d7SiDBdgs2QiQqxOAo8T-7" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;startArrow=classic;startFill=1;" target="d7SiDBdgs2QiQqxOAo8T-18" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.171" as="geometry">
+            <Array as="points">
+              <mxPoint x="265" y="440" />
+              <mxPoint x="440" y="440" />
+              <mxPoint x="530" y="440" />
+              <mxPoint x="540" y="440" />
+            </Array>
+            <mxPoint x="370" y="290" as="sourcePoint" />
+            <mxPoint x="620" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d7SiDBdgs2QiQqxOAo8T-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Contains/Contained in association" vertex="1">
+          <mxGeometry height="30" width="210" x="300" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="d7SiDBdgs2QiQqxOAo8T-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Chaplin Films. 1915&lt;br&gt;&lt;div&gt;(Preservation Manifestation)&lt;/div&gt;&lt;div&gt;(1972)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="460" y="350" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
