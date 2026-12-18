@@ -38,11 +38,11 @@ A Restoration Manifestation may be used to group the resulting Items created as 
 
 Where a released restored version of a moving image is acquired, then the acquired Item would link to a relevant Theatrical, Home Viewing, or other relevant type of Manifestation, for example:
 
-<center><object data="/diagrams/resjaws1.drawio.svg" type="image/svg+xml" width="50%"></object></center>
+<center><object data="/diagrams/resjaws1.drawio.svg" type="image/svg+xml" width="40%"></object></center>
 
 Or if Variants are not used then:
 
-<center><object data="/diagrams/resjaws2.drawio.svg" type="image/svg+xml" width="50%"></object></center>  
+<center><object data="/diagrams/resjaws2.drawio.svg" type="image/svg+xml" width="40%"></object></center>  
 
 Or where different copies of the same restored version are acquired:
 
