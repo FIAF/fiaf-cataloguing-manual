@@ -3,7 +3,7 @@
 <a id="sec-title_titling_of_digital-filenames"></a>
 <!-- ### Titling of Digital Filenames -->
 
-There is no one standard for naming digital files as the nature of materials and collections in different institutions and organisations are very different - as are their systems.
+There is no one standard for naming digital files as the nature of materials and collections in various institutions and organisations are very different - as are their systems.
 
 It is preferable and recommended to utilise the unique identification number of the actual Item record within the filename if possible, as this is less likely to change potentially, e.g. titles and other elements could change on the Item in the future, with data cleaning for instance, which would possibly mean having to rename the file itself as well.  Barcodes and location numbers can change over time as well so are similarly riskier to use. 
 
