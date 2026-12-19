@@ -128,7 +128,7 @@ All moving image Item descriptions should contain details of the physical/digita
 Institutions with archival moving images need to describe their holdings accurately for preservation, copying and reconstruction purposes.
 
 Often there will be physically separate Items, for example image, track, music, different colour bases, etc., which are all essential parts of a single moving image.[^4] Descriptive terminology covering all areas of physical description and attributes should be established in controlled lists of terms, to be applied in the relevant categories.
-The range of these and what they are can be established in-house or utilising an established list, for example, the [FIAF Glossary of Technical Terms](https://www.fiafnet.org/pages/E-Resources/Technical-Terms.html).
+The range of these and what they are can be established in-house or utilising an established list, for example, the [FIAF Glossary of Technical Terms](https://web.archive.org/web/20260920221844/https://www.fiafnet.org/pages/E-Resources/Technical-Terms.html).
 
 Each Item should have its own description, whether the physical/digital characteristics between Items differ in one way or another, for example, in length, gauge, base, sound, etc., or, the Items acquired are duplicate identical copies.
 
@@ -138,7 +138,7 @@ Institutions may record as much technical information as they wish or need, but 
 
 A digital file may contain several streams, such as video, audio, or subtitles, including multiple audio or subtitle alternatives. A digital object comprising related files may carry these elements within individual files or across separate files. Where technical characteristics differ between streams or components of a digital Item, make clear which values belong together and which stream or component they describe. This does not require separate catalogue records.
 
-Technical characteristics of digital objects may be obtained from embedded metadata or identified using tools such as [MediaInfo](https://mediaarea.net/en/MediaInfo). Check which stream or component each value describes.
+Technical characteristics of digital objects may be obtained from embedded metadata or identified using tools such as [MediaInfo](https://web.archive.org/web/20261217220445/https://mediaarea.net/en/MediaInfo). Check which stream or component each value describes.
 
 <a id="sec-media_type"></a>
 <a id="sec-item_general_media_type"></a>
@@ -375,7 +375,7 @@ For example, a DCP (Digital Cinema Package) is a package of related files rather
 Examples for value lists:
 
 PBCore essenceTrackEncoding vocabulary:
-[http://metadataregistry.org/concept/list/vocabulary_id/156.html](http://metadataregistry.org/concept/list/vocabulary_id/156.html)
+[http://metadataregistry.org/concept/list/vocabulary_id/156.html](https://web.archive.org/web/20260316235855/http://metadataregistry.org/concept/list/vocabulary_id/156.html)
 
 EBUCore Video Compression Code: [https://web.archive.org/web/20100415174921/http://www.ebu.ch/metadata/cs/web/ebu_VideoCompressionCodeCS_p.xml.htm](https://web.archive.org/web/20100415174921/http://www.ebu.ch/metadata/cs/web/ebu_VideoCompressionCodeCS_p.xml.htm)
 
@@ -386,9 +386,9 @@ The audio encoding used for the sound, whether carried as an audio stream within
 Examples for value lists:
 
 PBCore essenceTrackEncoding vocabulary:
-[http://metadataregistry.org/concept/list/vocabulary_id/156.html](http://metadataregistry.org/concept/list/vocabulary_id/156.html)
+[http://metadataregistry.org/concept/list/vocabulary_id/156.html](https://web.archive.org/web/20260316235855/http://metadataregistry.org/concept/list/vocabulary_id/156.html)
 
-EBU Audio Compression Code vocabulary: [https://www.ebu.ch/metadata/cs/ebu_AudioCompressionCodeCS.xml](https://www.ebu.ch/metadata/cs/ebu_AudioCompressionCodeCS.xml)
+EBU Audio Compression Code vocabulary: [https://www.ebu.ch/metadata/cs/ebu_AudioCompressionCodeCS.xml](https://web.archive.org/web/20261212074527/https://www.ebu.ch/metadata/cs/ebu_AudioCompressionCodeCS.xml)
 
 This vocabulary also includes sound systems and noise-reduction terms. Select values appropriate to audio encoding; describe sound systems and noise reduction under their respective attributes.
 
@@ -474,7 +474,7 @@ Individual institutions may also choose to capture further data as required, e.g
 [^2]: Developed from EN 15907, Instantiation type, with practical guidance for production, duplication, preservation, and access across film, audio, video, and digital objects.
 [^3]: EN 15907, “Inventory number,” p. 12
 [^4]: See The FIAF Cataloguing Rules for Film Archives (1991). 5. Physical Description. Introduction
-[^5]: The first edition of [The FIAF Moving Image Cataloguing Manual (2016)](https://www.fiafnet.org/images/tinyUpload/E-Resources/Commission-And-PIP-Resources/CDC-resources/20160920_Fiaf_Manual-WEB.pdf), §§3.1.5.1.1–3.1.5.1.2, uses General Carrier Type and Specific Carrier Type. These are not separately named elements in EN 15907; see the correspondence explained under Format in the Manifestation chapter.
+[^5]: The first edition of [The FIAF Moving Image Cataloguing Manual (2016)](https://web.archive.org/web/20260831055007/https://www.fiafnet.org/images/tinyUpload/E-Resources/Commission-And-PIP-Resources/CDC-resources/20160920_Fiaf_Manual-WEB.pdf), §§3.1.5.1.1–3.1.5.1.2, uses General Carrier Type and Specific Carrier Type. These are not separately named elements in EN 15907; see the correspondence explained under Format in the Manifestation chapter.
 [^7]: RDA 7.17.3 Colour of Moving Image
 [^8]: ISO 8601
 [^9]: Based on RDA 2.20.1.Basic Instructions on Making Notes on Manifestations or Items

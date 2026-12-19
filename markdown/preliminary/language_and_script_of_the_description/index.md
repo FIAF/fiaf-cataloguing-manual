@@ -9,7 +9,7 @@ Do not confuse this with describing the language of the soundtrack, which is not
 
 Data elements for the Variant, Manifestation and Item are recorded in the language that is on the Variant, Manifestation or Item and should be transcribed from the Item or from other sources in the appropriate language.
 Scripts, symbols or other characters that cannot be transcribed as presented or are other than that used by the cataloguing agency or institution may, if necessary, be transliterated in the script of the institution or replaced with a cataloguer’s description.
-Use a recognised standard for transliteration such as [ISO 9 for Cyrillic characters](https://www.iso.org/standard/3589.html), [Pinyin for Chinese characters](https://pinyin.info/), or [ALA-LC Romanization Tables](https://www.loc.gov/catdir/cpso/roman.html).
+Use a recognised standard for transliteration such as [ISO 9 for Cyrillic characters](https://web.archive.org/web/20261205223718/https://www.iso.org/standard/3589.html), [Pinyin for Chinese characters](https://web.archive.org/web/20261117203404/https://www.pinyin.info/), or [ALA-LC Romanization Tables](https://web.archive.org/web/20261214112324/https://www.loc.gov/catdir/cpso/roman.html).
 Give an explanatory note for the addition, if necessary.
 Optionally, enclose the cataloguer’s description in square brackets.
 

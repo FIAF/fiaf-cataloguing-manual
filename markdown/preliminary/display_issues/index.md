@@ -54,5 +54,5 @@ MARC21 tag
     245 03 An American in Paris
 
 See also [Reflecting graphics of on-screen Titles](../../titles/titles/index.md#sec-reflecting_graphics_of_onscreen_titles) and also [Cataloguer's Notes](../../appendices/cataloguers-notes/index.md) for more information.
-[^1]: [http://www.ifla.org/files/assets/cataloguing/isbd/isbd-cons_20110321.pdf](http://www.ifla.org/files/assets/cataloguing/isbd/isbd-cons_20110321.pdf)
-[^2]: [FIAF Cataloguing Rules 1991l](https://www.fiafnet.org/images/tinyUpload/E-Resources/Commission-And-PIP-Resources/CDC-resources/FIAF_Cat_Rules.pdf)
+[^1]: [http://www.ifla.org/files/assets/cataloguing/isbd/isbd-cons_20110321.pdf](https://web.archive.org/web/20261214055011/https://www.ifla.org/files/assets/cataloguing/isbd/isbd-cons_20110321.pdf)
+[^2]: [FIAF Cataloguing Rules 1991l](https://web.archive.org/web/20261202163544/https://www.fiafnet.org/images/tinyUpload/E-Resources/Commission-And-PIP-Resources/CDC-resources/FIAF_Cat_Rules.pdf)

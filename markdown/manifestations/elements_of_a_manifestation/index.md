@@ -78,7 +78,7 @@ Language and usage information can help distinguish language versions described 
 ### Language Terms
 Where possible, record the language(s) using the full form of name, e.g., French, Italian, etc. rather than abbreviations or codes, by taking the most suitable value(s) from a controlled list.
 
-This can be an in-house list but it is preferable to use a standard language list such as ISO 639 ([http://www.loc.gov/standards/iso639-2/php/code_list.php](http://www.loc.gov/standards/iso639-2/php/code_list.php)).
+This can be an in-house list but it is preferable to use a standard language list such as ISO 639 ([http://www.loc.gov/standards/iso639-2/php/code_list.php](https://web.archive.org/web/20261217203508/https://www.loc.gov/standards/iso639-2/php/code_list.php)).
 
 If no language can be determined, the information can be omitted or indicated by a value of “not known”.
 
@@ -223,17 +223,17 @@ Physical storage media are listed for institutions that catalogue them. Their fo
 Institutions may develop their own controlled lists or refer to existing sources. These include SMPTE standards, engineering guidelines, and recommended practices, as well as the following:
 
 !!! example "Examples of sources"
-    YEE ([http://myee.bol.ucla.edu/catrul.doc](http://myee.bol.ucla.edu/catrul.doc)) 5.3.3 (physical carriers)
+    YEE ([http://myee.bol.ucla.edu/catrul.doc](https://web.archive.org/web/20220120141837/http://myee.bol.ucla.edu/catrul.doc)) 5.3.3 (physical carriers)
 
     AMIM2 5D, pp. 18-19 (for gauges/width values)
 
     AMIM2 5B7, pp. 10-11 (including both “tape” and “disc” based video formats).
 
-    RDA 3.20; YEE ([http://myee.bol.ucla.edu/catrul.doc](http://myee.bol.ucla.edu/catrul.doc)) 5.3.14 (for encoding formats).
+    RDA 3.20; YEE ([http://myee.bol.ucla.edu/catrul.doc](https://web.archive.org/web/20220120141837/http://myee.bol.ucla.edu/catrul.doc)) 5.3.14 (for encoding formats).
 
-    PBCore instantiationPhysical [http://metadataregistry.org/concept/list/vocabulary_id/145.html](http://metadataregistry.org/concept/list/vocabulary_id/145.html) (for physical carriers)
+    PBCore instantiationPhysical [http://metadataregistry.org/concept/list/vocabulary_id/145.html](https://web.archive.org/web/20260308043954/http://metadataregistry.org/concept/list/vocabulary_id/145.html) (for physical carriers)
 
-    PBCore instantiationDigital ([http://pbcore.org/pbcoreinstantiation/instantiationdigital/](http://pbcore.org/pbcoreinstantiation/instantiationdigital/)) (for broad digital formats)
+    PBCore instantiationDigital ([http://pbcore.org/pbcoreinstantiation/instantiationdigital/](https://web.archive.org/web/20180910121854/http://pbcore.org:80/pbcoreinstantiation/instantiationdigital/)) (for broad digital formats)
 
 <a id="sec-projection_characteristics_of_a_manifestation"></a>
 ### Projection Characteristics of a Manifestation
@@ -256,7 +256,7 @@ A suggested list of examples, which is open and not exhaustive, includes:
 - 2.39:1
 - 4:3
 
-Fuller details and examples of “aspect ratio” value lists can be found in the Technical Glossary of Common Audiovisual Terms (National Film and Sound Archive Australia), [The Advanced Projection Manual](https://iupress.org/9782960029611/the-advanced-projection-manual) and the PBCore essenceTrackAspect Ratio [http://metadataregistry.org/concept/list/vocabulary_id/129.html](http://metadataregistry.org/concept/list/vocabulary_id/129.html)
+Fuller details and examples of “aspect ratio” value lists can be found in the Technical Glossary of Common Audiovisual Terms (National Film and Sound Archive Australia), [The Advanced Projection Manual](https://web.archive.org/web/20250127191859/https://iupress.org/9782960029611/the-advanced-projection-manual/) and the PBCore essenceTrackAspect Ratio [http://metadataregistry.org/concept/list/vocabulary_id/129.html](https://web.archive.org/web/20260125093637/http://metadataregistry.org/concept/list/vocabulary_id/129.html)
 
 
 The intended presentation aspect ratio reflects the compositional intentions of the original content makers.[^6] Distinguish alterations to the image, such as cropping or stretching, from changes to the surrounding frame, such as letterboxing or pillarboxing. Cropping may remove image information.[^7] Adding borders does not, by itself, change the image's proportions or remove content.
@@ -304,7 +304,7 @@ Select terms from one or more controlled vocabularies, as appropriate to the asp
 
 - 3D
 
-Further examples can be found in [The Advanced Projection Manual](https://iupress.org/9782960029611/the-advanced-projection-manual/).
+Further examples can be found in [The Advanced Projection Manual](https://web.archive.org/web/20250127191859/https://iupress.org/9782960029611/the-advanced-projection-manual/).
 
 <a id="sec-sound_characteristics_of_a_manifestation"></a>
 ### Sound Characteristics of a Manifestation
@@ -534,8 +534,8 @@ Dates and country of Manifestation are not elements of a Manifestation under EN 
 [^1]: Partially based on EN 15907, 6.8 except for the physical components/units number, which is not provided for in the standard.
 [^2]: Based on FIAF Cataloguing Rules for Film Archives 1991, 5.3.4.1, 87.
 [^3]: Based on FIAF Cataloguing Rules for Film Archives 1991, 5.3.4.2.
-[^4]: The V-ISAN represents the third segment of the ISAN number, which consists of a 96-bits number structured as follows: the first is the root, which identifies the work, the second is the episode section, which identifies the part within a multi-part work, the third is the so-called version section, which identifies Variants and Manifestations (particularly as far as format changes and “media embodiments”, such as Blu-Ray, digital files, tapes, etc.., are concerned): see [http://www.isan.org/docs/isan_user_guide.pdf](http://www.isan.org/docs/isan_user_guide.pdf), Version 2.2.2. February 2012, 13/49.
-[^5]: DOI (= Digital Object Identifier): see [http://www.doi.org/](http://www.doi.org/).
+[^4]: The V-ISAN represents the third segment of the ISAN number, which consists of a 96-bits number structured as follows: the first is the root, which identifies the work, the second is the episode section, which identifies the part within a multi-part work, the third is the so-called version section, which identifies Variants and Manifestations (particularly as far as format changes and “media embodiments”, such as Blu-Ray, digital files, tapes, etc.., are concerned): see [http://www.isan.org/docs/isan_user_guide.pdf](https://web.archive.org/web/20261019182110/https://www.isan.org/docs/isan_user_guide.pdf), Version 2.2.2. February 2012, 13/49.
+[^5]: DOI (= Digital Object Identifier): see [http://www.doi.org/](https://web.archive.org/web/20261217174253/https://www.doi.org/).
 [^6]: This definition from Academy Film Archive in-house glossary of terms, and OLAC, Moving Image Works, Part 3a: Operational Definitions (08/09) (PDF Document), [https://web.archive.org/web/20110702223309/http://olacinc.org/drupal/capc_files/MIW_3a.pdf](https://web.archive.org/web/20110702223309/http://olacinc.org/drupal/capc_files/MIW_3a.pdf).
 [^7]: OLAC, Moving Image Works, Part 3a: Operational Definitions (08/09) (PDF Document), [https://web.archive.org/web/20110702223309/http://olacinc.org/drupal/capc_files/MIW_3a.pdf](https://web.archive.org/web/20110702223309/http://olacinc.org/drupal/capc_files/MIW_3a.pdf).
 [^8]: Based on the Academy Film Archive in-house glossary of terms.
@@ -545,8 +545,8 @@ Dates and country of Manifestation are not elements of a Manifestation under EN 
 [^13]: AMIM2, 5B5, p.9
 [^14]: RDA: 3.4.0.4
 [^15]: Based on FIAF Cataloguing Rules for Film Archives 1991, 5.3.4.2.
-[^16]: Definition of “Stretch frame” taken from: [http://www.nfsa.gov.au/preservation/glossary/stretch-frame](http://www.nfsa.gov.au/preservation/glossary/stretch-frame).
+[^16]: Definition of “Stretch frame” taken from: [http://www.nfsa.gov.au/preservation/glossary/stretch-frame](https://web.archive.org/web/20160913062839/http://nfsa.gov.au/preservation/glossary/stretch-frame).
 [^17]: Adapted from FIAF Cataloguing Rules for Film Archives 1991 5.3.4.2.
 [^18]: Based on RDA 2.20.1.Basic Instructions on Making Notes on Manifestations or Items
 [^format_standard]: EN 15907:2010, §6.7, Format. Carrier type and Gauge are elements within its broader Format description, alongside aspect ratio, sound system, and colour; this is a correspondence, not an assertion of identical scope.
-[^format_history]: See the first edition of [The FIAF Moving Image Cataloguing Manual (2016)](https://www.fiafnet.org/images/tinyUpload/E-Resources/Commission-And-PIP-Resources/CDC-resources/20160920_Fiaf_Manual-WEB.pdf), §§2.3.4.1.1–2.3.4.1.2 (Manifestation) and §§3.1.5.1.1–3.1.5.1.2 (Item), General Carrier Type and Specific Carrier Type.
+[^format_history]: See the first edition of [The FIAF Moving Image Cataloguing Manual (2016)](https://web.archive.org/web/20260831055007/https://www.fiafnet.org/images/tinyUpload/E-Resources/Commission-And-PIP-Resources/CDC-resources/20160920_Fiaf_Manual-WEB.pdf), §§2.3.4.1.1–2.3.4.1.2 (Manifestation) and §§3.1.5.1.1–3.1.5.1.2 (Item), General Carrier Type and Specific Carrier Type.
