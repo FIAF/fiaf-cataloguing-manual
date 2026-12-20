@@ -33,7 +33,7 @@ Where appropriate, the supplied/devised title for Works and Variants will be inh
 
 NOTE: The guidelines for the construction of partially or fully supplied/devised titles have traditionally incorporated display concerns by recommending the consistent placement of different components of data in the title field of a record.
 Current data content standards, such as RDA, mean to separate display from content rules.
-These guidelines straddle the middle by providing recommendations for concatenating data in the title field, or allowing a more atomized way of indexing.
+These guidelines straddle the middle by providing recommendations for concatenating data in the title field, or allowing a more atomised way of indexing.
 
 Additionally, some institutions place the partially or fully supplied/devised titles in square or rounded brackets.
 Traditionally, the presence of brackets indicates information taken from a place other than the Item being catalogued.

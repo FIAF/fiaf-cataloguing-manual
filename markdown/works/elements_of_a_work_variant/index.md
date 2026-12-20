@@ -369,7 +369,7 @@ Language term and usage included on a Work record should only pertain to the ori
 <a id="sec-content_description"></a>
 ## Content description (synopses, shotlists, etc)[^11]
 Write a concise, objective, non-critical summary of the content of the moving image Work.
-Content descriptions can be synposes, brief TV guide-like one sentence description, shotlists, etc. There can be more than one type of content description in the record, e.g. it is possible to have both a shotlist and a synopsis.
+Content descriptions can be synposes, brief TV guide-like one sentence description, shotlists, etc. There can be more than one type of content description in a record, e.g. it is possible to have both a shotlist and a synopsis.
 
 The content description should be written in a style that is easy to read.
 It should not include technical terms, abbreviations, or allusions significant to a specialist audience, unless necessary.
@@ -379,7 +379,7 @@ If acceptable summaries are already available in secondary sources, cataloguers 
 
 Where a database uses keyword searching as an access point, then the cataloguer needs to consider what relevant words would be good to include in the descriptive text from the perspective of user searching and discovery.
 
-For systems depending on keyword searching rather than using subject terms, synopses or descriptions may need to be larger and fuller than a concise summary to accommodate this.
+For systems depending on keyword searching, rather than using subject terms, synopses or descriptions may need to be larger and fuller than a concise summary to accommodate this.
 
 !!! example "Example"
     An historical drama set in 16th century England in which King Henry VIII divorces his wife, Catherine of Aragon, and marries Anne Boleyn, a former lady-in-waiting, who is in love with Sir Thomas Wyatt. After several years, Henry becomes infatuated with Lady Jane Seymour and arranges to have the innocent Anne found in a compromising situation with Sir Thomas. Anne is tried for infidelity, found guilty, and executed.
@@ -663,7 +663,7 @@ For example, in the film Brighton Rock (United Kingdom, 1948) the place of Bri
 
 Place is more likely to be a core subject term in cataloguing non-fiction moving images. For example, Bunkar: The Last of the Varanasi Weavers (India, 2018) is a documentary that focuses on the lives of the weavers of Varanasi in Uttar Pradesh. Gulabi Gang (India, 2014) is about a women’s movement standing against gender violence and caste oppression, but the geographical place Bundelkhand is also relevant to add as a subject term both for context and because there are shots of the area in the film.
 
-With fiction moving images, care is needed not to confuse place within the storyline of the moving image with shooting location during filming, e.g. the early Alfred Hitchcock film The Manxman (Uk, 1926) is set in a fishing village in the Isle of Man, but was actually filmed on location in Cornwall, England.
+With fiction moving images, care is needed not to confuse place within the storyline of the moving image with shooting location during filming, e.g. the early Alfred Hitchcock film The Manxman (United Kingdom, 1926) is set in a fishing village in the Isle of Man, but was actually filmed on location in Cornwall, England.
 
 If adding place as a subject it would not therefore be Cornwall but the Isle of Man, since that is what the film is actually about and where it is set.
 
@@ -753,7 +753,7 @@ According to the 2004 law, the biggest part of the cast and crew, the locations,
 [^3]: The first of these was the formula followed by the British Film Institute. BFI CID Stylistics Manual – 2nd Edition. A.8.1., which subsequently changed to using a country of reference ordering based more on the on-screen ordering of production companies. CID Cataloguing Manual|Moving Image Catalogue (revised 2022). F.4 and F.4.1.
 [^4]: <https://www.iso.org/iso-3166-country-codes.html>
 [^5]: ISO 3166-3 Codes for the representation of names of countries and their subdivisions -- Part 3: Code for formerly used names of countries, is available for purchase as a PDF on the ISO website: [http://www.iso.org/iso/home/store/catalogue_tc/catalogue_detail.htm?csnumber=2130](https://web.archive.org/web/20130127171945/http://www.iso.org/iso/home/store/catalogue_tc/catalogue_detail.htm?csnumber=2130)
-[^6]: SSRs were often officially formed on different dates between 1918 and the 1930s, and there were also often subsequent boundary changes between them. For further exploration of this see ADD LINK TO CDC FIAF website Ukraine document if latter has been enhanced with additional details
+[^6]: SSRs were often officially formed on different dates between 1918 and the 1930s, and there were also often subsequent boundary changes between them. 
 [^7]: EN 15907, 6.6 Year of Reference, p.20
 [^8]: Irish Film Archive, p.13.
 [^9]: FIAF Cataloguing Rules for Film Archives (1991), 3.5.4, p.64
@@ -763,7 +763,7 @@ According to the 2004 law, the biggest part of the cast and crew, the locations,
 [^13]: FIAF Cataloguing Rules for Film Archives (1991) 7.2.16. Contents
 [^14]: See article 'There was this Film about… The Case for the Shotlist', by Olwen Terris. Journal of Film Preservation. Issue 56. June 1998. pp.54-57. <https://www.calameo.com/fiaf/read/000918540175dd7f1457e> 
 [^15]: Irish Film Archive, p.23.
-[^16]: EN 15907, 6.17.3 Elements, Description type, p.30.
-[^17] : For further information on subject indexing in cataloguing see article 'What You Don't See and Don't Hear': Subject Indexing Moving Images, by Olwen Terris. Journal of Film Preservation. Issue 62. 2001. pp.40-43. <https://www.calameo.com/fiaf/read/000918540204282278bf4>
+[^16]: EN 15907, 6.17.3 Elements, Description type, p.30.  
+[^17]: For further information on subject indexing in cataloguing see article 'What You Don't See and Don't Hear': Subject Indexing Moving Images, by Olwen Terris. Journal of Film Preservation. Issue 62. 2001. pp.40-43. <https://www.calameo.com/fiaf/read/000918540204282278bf4>
 [^18]: Based on RDA 2.20.1.Basic Instructions on Making Notes on Manifestations or Items  
 [^19]: EN 15907, 6.13 Decision event, pp.26-27.

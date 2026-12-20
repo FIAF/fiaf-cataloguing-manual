@@ -147,7 +147,7 @@ A published Manifestation for viewing in the home or similar small-scale private
 !!! example "Example"  
     A day in the life. Four portraits of post-war Britain (UK, DVD/Blu-ray, 2010)  
 
-The most used formats are VHS, DVD, and Laserdisc, but this definition can also include 9.5mm Pathé Baby or 8mm packages in use from the 1950s-1980s (e.g.. the 1977 Star Wars home video in 8mm).  
+The most used formats are VHS, DVD, Blu-ray and Laserdisc, but this definition can also include 9.5mm Pathé Baby or 8mm packages in use from the 1950s-1980s (e.g.. the 1977 Star Wars home video in 8mm).  
 
 NOTE: When the production process involves changes related to the publication, marketing, etc. (e.g., a change in publisher, a repackaging, a new distributor and so on), the resulting product may be considered a new Manifestation as well (see [Boundaries between Manifestations](../../boundaries/boundaries_between_manifestations/index.md)).
 
@@ -182,7 +182,7 @@ A moving image Manifestation type for TV transmission. It encompasses profession
 
 <a id="sec-internet"></a>
 ### Internet
-A moving image Manifestation distributed on the Internet (stream or download) for works of any type, those conceived as Internet works or those conceived in other type but subsequently distributed on the internet (for free or paid subscription).
+A moving image Manifestation distributed on the Internet (stream or download) for works of any type, those conceived as Internet works or those conceived as another type but subsequently distributed on the internet (for free or paid subscription).
 
 !!! example "Example"  
     Amor pedestre (Italy, 1914. Marcel Fabre)  
@@ -193,11 +193,11 @@ A moving image Manifestation distributed on the Internet (stream or download) fo
     A film Johnnie (United States of America, 1914. George Nichols)  
     Translated Variant: Danish intertitles -35mm silent – tinted – Denmark 191[?] -Title: Chaplin fridsstöraren  
     Preservation Variant: (of Translated Variant)  
-    Manifestation 1: Internet – digital file – [201-?] – European Film Gateway (internet publisher)   http://www.europeanfilmgateway.eu/it/node/33/detail/A+film+Johnnie/video:MTU4Yzg1OWUtZGJhZC00ZGUxLTg2MWYtZDEyM2Y0YTA3ODQ0X1VtVndiM05wZEc5eWVWTmxjblpwWTJWU1pYTnZkWEpqWlhNdlVtVndiM05wZEc5eWVWTmxjblpwWTJWU1pYTnZkWEpqWlZSNWNHVT06OmF2Q3JlYXRpb24uZGZpLmRrL0RGSV9hdkNyZWF0aW9uXzQwNjM0/paging:dmlkZW8tMS00LWltYWdlLTEtNC1zb3VuZC0xLTQtcGVyc29uLTEtNC10ZXh0LTEtNA== 13’)  
+    Manifestation 1: Internet – digital file – [201-?] – European Film Gateway (internet publisher)   <http://www.europeanfilmgateway.eu/it/node/33/detail/A+film+Johnnie/video:MTU4Yzg1OWUtZGJhZC00ZGUxLTg2MWYtZDEyM2Y0YTA3ODQ0X1VtVndiM05wZEc5eWVWTmxjblpwWTJWU1pYTnZkWEpqWlhNdlVtVndiM05wZEc5eWVWTmxjblpwWTJWU1pYTnZkWEpqWlZSNWNHVT06OmF2Q3JlYXRpb24uZGZpLmRrL0RGSV9hdkNyZWF0aW9uXzQwNjM0/paging:dmlkZW8tMS00LWltYWdlLTEtNC1zb3VuZC0xLTQtcGVyc29uLTEtNC10ZXh0LTEtNA== 13’>    
 
 !!! example "Example"  
     Brennende Grenze (Germany, 1926-27. Erich Waschneck)  
-    Manifestation 1: Internet –digital file – [200-?] –Deutsches Filminstitut – DIF (internet publisher) http://www.filmportal.de/node/42289/video/1219949 – 2h 26’ 18’’  
+    Manifestation 1: Internet –digital file – [200-?] –Deutsches Filminstitut – DIF (internet publisher) <http://www.filmportal.de/node/42289/video/1219949> – 2h 26’ 18’’  
 
 !!! example "Example"
     Hollywood Stadium mystery (United States of America, 1938. David Howard )  

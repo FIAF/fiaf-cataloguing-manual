@@ -1,12 +1,12 @@
 
 <a id="sec-work_variant_description_type"></a>
 ## Work Description Type[^1]
-The description type establishes the general focus of the Work being catalogued, whether it is a complete Work in one part, a Work made up of several parts, or a physical group or collection of Works.
+The description type establishes the general focus of the Work being catalogued, whether it is a complete Work in one part, a Work made up of several parts, or a physical group or collection of Works. They are a further categorisation of Works. 
 Providing this information helps the cataloguer and user understand the context of the Work being described, and whether it has any relationships with other Works.
 For example, a television series could be catalogued as a Serial, which implies that there could be related Works (episodes) catalogued as Monographs.
 
 Record the level of description of the work being catalogued, for example, “analytic,” “monographic,” “serial,” etc., according to a controlled vocabulary.
-The terms used in this Manual are derived from traditional bibliographic cataloguing rules and from EN 15907, but an institution may choose to create its own list of terms.
+The terms used in this Manual are derived from traditional bibliographic cataloguing rules and from EN 15907, but an institution may choose to create its own list of terms if necessary.
 
 The Types below reflect terms used in Section 4.1.2 Attributes in the CEN standard EN 15907.[^2] 
 
@@ -38,10 +38,10 @@ Complete content in one part or intended to be completed in a finite number of p
 
 
 !!! example "Example"
-    Gangs of Lagos (Nigeria, 2023). Jadesola Osiberu.
+    Gangs of Lagos (Nigeria, 2023. Jadesola Osiberu)  
 
 !!! example "Example"
-    Harry Potter and the goblet of fire (United Kingdom/United States of America, 2005). Mike Newell.
+    Harry Potter and the goblet of fire (United Kingdom/United States of America, 2005. Mike Newell)    
 
 This is also applicable to television episodes.  
 The record for the television series itself is catalogued as a Serial.  
@@ -118,9 +118,9 @@ These titles should then be linked to the collection-level description in either
 
 - Aggregate compilation videos/DVDs that are collections of individual works existing as entities in their own right, e.g. "Portrait of a miner" is a DVD of various Mining review shorts which had their own individual release as complete entities or works.
 
-  "Portrait of a miner" would be created as the work title, with the description level of Collection.
+  "Portrait of a miner" could be created as the work title, with the description level of Collection.
 
-  Each of the Mining review Works used in Portrait of a miner would then be linked to it and assigned a “contained in” relationship (see [Modelling Aggregates](../../aggregates/modelling_aggregates/index.md#sec-modelling_aggregates)).
+  Each of the Mining review Works used in Portrait of a miner could then be linked to it and assigned a “contained in” relationship (see [Modelling Aggregates](../../aggregates/modelling_aggregates/index.md#sec-modelling_aggregates)).
 
 Provide a list of the compiled works contained in the Collections Work in its Synopsis or Summary field.
 

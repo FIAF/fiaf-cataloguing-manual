@@ -59,7 +59,7 @@ Works include:
 !!! example "Example"
     Marathon (Spain, 1992, Carlos Saura)
 
-*Moving Images created by use of automatic devices such as surveillance cameras, scientific or medical instruments, etc.*[^5][^6].
+*Moving Images created by use of automatic devices such as surveillance cameras, scientific or medical instruments, etc.*[^5]   [^6].
 
 !!! example "Example"
     Birmingham Town Hall Car Park. Camera 7. (United Kingdom, 2015, NCP)
