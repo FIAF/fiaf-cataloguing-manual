@@ -14,7 +14,7 @@ Create an unambiguous reference to the Variant using a unique identifier and ind
 The identifier should be a numerical or alphanumerical reference.
 This identifier is for the content of the Work variant, not for a specific Item.
 Work, Manifestations and Items have their own Identifiers, discussed in other sections.
-This Work Identifier is shared by all Variants, Manifestations and Items associated to the Work.
+The Work Identifier is shared by all Variants, Manifestations and Items associated to the Work.
 
 In a way, a unique Variant Identifier can have more value than a Variant’s Title.
 Titles can confuse through different spellings, translations, and are not unique (i.e., King Kong).
@@ -160,7 +160,7 @@ An institution may decide to replicate the synopsis and/or shotlist of the Work 
 
 Alternatively an institution may choose only to add information about the content of the moving image Variant where it differs from the content of the Work, rather than duplicate data.
 
-Where the Variant is simply a different language edition (i.e. dubbed or subtitled) or a different colour and there is no change at all to the content then it is not necessary to include a synopsis or shotlist as the linked Work should have one.
+Where the Variant is simply a different language edition (i.e. dubbed or subtitled) or a different colour, and there is no change at all to the content, then it is not necessary to include a synopsis or shotlist as the linked Work should have one.
 
 The content description can be based on a viewing of the Variant, accompanying documentation, or secondary sources, but the source should be clearly noted.
 
