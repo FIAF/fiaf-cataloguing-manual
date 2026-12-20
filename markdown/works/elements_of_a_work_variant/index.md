@@ -369,7 +369,7 @@ Language term and usage included on a Work record should only pertain to the ori
 <a id="sec-content_description"></a>
 ## Content description (synopses, shotlists, etc)[^11]
 Write a concise, objective, non-critical summary of the content of the moving image Work.
-Content descriptions can be synposes, brief TV guide-like one sentence description, shotlists, etc. There can be more than one type of content description in the record, e.g. it is possible to have both a shotlist and a synopsis.
+Content descriptions can be synposes, brief TV guide-like one sentence description, shotlists, etc. There can be more than one type of content description in a record, e.g. it is possible to have both a shotlist and a synopsis.
 
 The content description should be written in a style that is easy to read.
 It should not include technical terms, abbreviations, or allusions significant to a specialist audience, unless necessary.
