@@ -172,7 +172,7 @@ Include a qualifying keyword or otherwise denote the type of summary (e.g. Synop
 ## Subject/Genre/Form Terms
 Provide access to the Work by means of subjects (or subject identifiers) that describe the content of the Work, and additionally by genre(s) and/or form(s) (or identifiers) of which the Work is an example (i.e. what the Work is). Works should ideally have at least one Genre (and/or Form) and one Subject term as a minimum.
 
-See [LINK to WORK CHAPTER]
+See [Work](../../works/elements_of_a_work_variant/index.md#sec-country_of_reference)
 
 <a id="sec-assigning_subject_terms"></a>
 ### Assigning Subject terms
