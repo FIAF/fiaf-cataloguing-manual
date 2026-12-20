@@ -99,7 +99,7 @@ Unidentified episode).
 Unedited footage from a known, named television programme (e.g.
 a compilation of outtakes from 60 Minutes) is another case where a Work may have a partially supplied/devised title.
 
-Institutions should rely upon in-house lists of standardised form terms to be used as additions to/indexed as an attribute of such related titles, or utilise established standardised lists such as Library of Congress Genre/Form Terms for Library and Archival Materials (LCGFT), or rely upon the “form terms” list provided in [List of form terms for Supplied/Devised titles](../../appendices/value-lists/list_of_form_terms_for_supplied_devised_titles/index.md#sec-list_of_form_terms_for_supplied_devised_titles).
+Institutions should rely upon in-house lists of standardised form terms to be used as additions to/indexed as an attribute of such related titles, or utilise established standardised lists such as Library of Congress Genre/Form Terms for Library and Archival Materials (LCGFT), or rely upon the “form terms” list provided in [List of form terms for Supplied/Devised titles](#sec-list_of_form_terms_for_supplied_devised_titles).
 
 **General guidelines for Partially Supplied/Devised titles**[^3]
 
@@ -249,7 +249,7 @@ Where ascertainable, when the content being described consists of one specific f
 
 Optionally (or additionally), establish a link with any Form terms index adopted by your institution, if applicable.
 
-Institutions should rely upon in-house lists of standardised form terms, or utilise established standardised lists such as Library of Congress Genre/Form Terms for Library and Archival Materials (LCGFT), or rely upon the list provided in [List of form terms for Supplied/Devised titles](../../appendices/value-lists/list_of_form_terms_for_supplied_devised_titles/index.md#sec-list_of_form_terms_for_supplied_devised_titles).
+Institutions should rely upon in-house lists of standardised form terms, or utilise established standardised lists such as Library of Congress Genre/Form Terms for Library and Archival Materials (LCGFT), or rely upon the list provided in [List of form terms for Supplied/Devised titles](#sec-list_of_form_terms_for_supplied_devised_titles).
 
 !!! example "Example"
     Announcements 
@@ -373,7 +373,7 @@ Use numbers to distinguish separate content when there is more than one unidenti
 
     Unidentified television series. Quiz show. Unidentified episodes
 
-For a more comprehensive list of form terms to use with FULLY or PARTIALLY Supplied/Devised titles, see table [List of form terms for Supplied/Devised titles](../../titles/supplied_devised_titles/index.md#sec-list_of_form_terms_for_supplied_devised_titles).
+For a more comprehensive list of form terms to use with FULLY or PARTIALLY Supplied/Devised titles, see table [List of form terms for Supplied/Devised titles](#sec-list_of_form_terms_for_supplied_devised_titles).
 
 <a id="sec-music_videos"></a>
 ## Music videos
