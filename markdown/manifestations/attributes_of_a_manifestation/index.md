@@ -182,7 +182,7 @@ A moving image Manifestation type for TV transmission. It encompasses profession
 
 <a id="sec-internet"></a>
 ### Internet
-A moving image Manifestation distributed on the Internet (stream or download) for works of any type, those conceived as Internet works or those conceived in other type but subsequently distributed on the internet (for free or paid subscription).
+A moving image Manifestation distributed on the Internet (stream or download) for works of any type, those conceived as Internet works or those conceived as another type but subsequently distributed on the internet (for free or paid subscription).
 
 !!! example "Example"  
     Amor pedestre (Italy, 1914. Marcel Fabre)  
