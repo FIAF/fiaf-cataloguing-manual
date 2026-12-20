@@ -2,7 +2,7 @@
 
 Here are some recommendations if you are new or starting from scratch. Please keep in mind that these are my own views, but I think they might help:
 
-1. Write down your in-house cataloguing rules for everyone to use and revise and update over time.
+1. Write down your in-house cataloguing rules for everyone to use, and revise and update over time.
    
 2. When you start from scratch: Inventory first, then work in layers. Don't always go for the perfect catalogued record at the point of creation; all required data and information may not be immediately available and records can always be added to and enhanced gradually or later.
    
