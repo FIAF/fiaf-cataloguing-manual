@@ -1,12 +1,12 @@
 
 <a id="sec-work_variant_description_type"></a>
 ## Work Description Type[^1]
-The description type establishes the general focus of the Work being catalogued, whether it is a complete Work in one part, a Work made up of several parts, or a physical group or collection of Works.
+The description type establishes the general focus of the Work being catalogued, whether it is a complete Work in one part, a Work made up of several parts, or a physical group or collection of Works. They are a further categorisation of Works. 
 Providing this information helps the cataloguer and user understand the context of the Work being described, and whether it has any relationships with other Works.
 For example, a television series could be catalogued as a Serial, which implies that there could be related Works (episodes) catalogued as Monographs.
 
 Record the level of description of the work being catalogued, for example, “analytic,” “monographic,” “serial,” etc., according to a controlled vocabulary.
-The terms used in this Manual are derived from traditional bibliographic cataloguing rules and from EN 15907, but an institution may choose to create its own list of terms.
+The terms used in this Manual are derived from traditional bibliographic cataloguing rules and from EN 15907, but an institution may choose to create its own list of terms if necessary.
 
 The Types below reflect terms used in Section 4.1.2 Attributes in the CEN standard EN 15907.[^2] 
 
