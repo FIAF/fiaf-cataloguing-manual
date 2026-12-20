@@ -172,11 +172,11 @@ Include a qualifying keyword or otherwise denote the type of summary (e.g. Synop
 ## Subject/Genre/Form Terms
 Provide access to the Work by means of subjects (or subject identifiers) that describe the content of the Work, and additionally by genre(s) and/or form(s) (or identifiers) of which the Work is an example (i.e. what the Work is). Works should ideally have at least one Genre (and/or Form) and one Subject term as a minimum.
 
-See [Work](../../works/elements_of_a_work_variant/index.md#sec-country_of_reference)
+See [Work](../../works/elements_of_a_work_variant/index.md#sec-subject_genre_form_terms")
 
 <a id="sec-assigning_subject_terms"></a>
 ### Assigning Subject terms
-When considering the assigning of subject terms to a moving image Work record there are two main components to consider in making an intellectual assessment; the contexts of what is seen onscreen as well as what the images are about conceptually. See [LINK to WORK CHAPTER]
+When considering the assigning of subject terms to a moving image Work record there are two main components to consider in making an intellectual assessment; the contexts of what is seen onscreen as well as what the images are about conceptually. See [Work](../../works/elements_of_a_work_variant/index.md#sec-subject_genre_form_terms")
 
 <a id="sec-notes"></a>
 ## Notes
