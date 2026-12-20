@@ -96,7 +96,7 @@ As explained below, these guidelines recommend, where possible, applying two qua
 
 In the absence of a clear release or broadcast date, provide a year of creation or production, or else an estimated year in combination with a Date Precision .
 
-Record any dates associated with the Variants formatted according to [ISO 8601](https://www.iso.org/standard/40874.html) or other available resources, such as [EDTF](https://www.loc.gov/standards/datetime/) (Extended Date Time Format).
+Record any dates associated with the Variants formatted according to [ISO 8601](https://web.archive.org/web/20261218010426/https://www.iso.org/standard/40874.html) or other available resources, such as [EDTF](https://web.archive.org/web/20261218113106/https://www.loc.gov/standards/datetime/) (Extended Date Time Format).
 ISO 8601 prescribes that dates should be formatted hierarchically as Year-Month-Day, using this convention: YYYY-MM-DD.
 
 !!! example "Example"  
@@ -140,7 +140,7 @@ More than one language can occur in different forms, depending on how the conten
 ### Language Term
 Record the language(s) by taking the most suitable value(s) from a controlled list of languages.
 
-This can be an in-house list but it is preferable to use a standard language list such as the ISO 639 codes, including ISO 639-2, 693-3 and 639-5 (http://www.loc.gov/standards/iso639-2/langhome.html).
+This can be an in-house list but it is preferable to use a standard language list such as the ISO 639 codes, including ISO 639-2, 693-3 and 639-5 (https://web.archive.org/web/20261214151753/https://www.loc.gov/standards/iso639-2/langhome.html).
 
 Optionally, record the language code as found in ISO 639, where allowable.
 

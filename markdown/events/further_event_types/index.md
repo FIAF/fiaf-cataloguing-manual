@@ -51,7 +51,7 @@ Record the country or other political or physical geographic entity where the Pu
 
 If known and considered of relevance, record the name of the city or smaller geographic entity where the Publication Event took place.
 
-For the treatment of the geographical names, see [Getty Thesaurus of Geographic Names (TGN)](https://www.getty.edu/research/tools/vocabularies/tgn/index.html), or some other recognised standard.
+For the treatment of the geographical names, see [Getty Thesaurus of Geographic Names (TGN)](https://web.archive.org/web/20261202031729/http://www.getty.edu/research/tools/vocabularies/tgn/index.html), or some other recognised standard.
 
 If known and considered of relevance, record the name of the event that the publication was a part of (e.g., name of a film festival, distribution channel of a broadcaster, etc.)
 
@@ -534,5 +534,5 @@ Information describing the condition of the item in greater detail. In many case
 [^4]: EN 15907 6.15 IPR Registration, pp. 23-24  
 [^5]: There is no designated separate Restoration Event in EN 15907, and as there can often be an overlap in the types of activity associated with both preservation and restoration, we extended the definition given in the 2016 FIAF Manual.  
 [^6]: EN 15907, 6.13 Decision event, pp. 26-27
-[^20]: [PREMIS offical homepage](https://www.loc.gov/standards/premis/).
+[^20]: [PREMIS offical homepage](https://web.archive.org/web/20261212174828/https://www.loc.gov/standards/premis/).
 [^21]: [Example from meemoo of an 8mm film scanning event, including PREMIS-coded attributes of the source film item.](https://github.com/viaacode/sip-examples/blob/main/2.1/film_standard_mkv/uuid-2746e598-75cd-47b5-9a3e-8df18e98bb95/metadata/preservation/premis.xml)

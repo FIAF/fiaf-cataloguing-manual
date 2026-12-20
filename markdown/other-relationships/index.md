@@ -22,7 +22,7 @@ Describe or demonstrate Work-to-Work relationships through linking to the Work i
 Remember, a Work based on a pre-existing Work should be identified as a Variant of the same Work unless it has been so significantly changed as to have become a new related Work.[^3] See [Boundaries between Works](../boundaries/boundaries_between_works/index.md) and [Boundaries between Works and Variants](../boundaries/boundaries_between_works_and_variants/index.md) for determining when a Work should be identified as a new, but related Work and when it should be identified as a Variant of the original Work.
 
 
-These equate to the HasOtherRelation in the Relationships section of the [EN15907 data model for Work](https://filmstandards.org/fsc/index.php?title=EN_15907_HasOtherRelation).
+These equate to the HasOtherRelation in the Relationships section of the [EN15907 data model for Work](https://web.archive.org/web/20250522070506/https://filmstandards.org/fsc/index.php?title=EN_15907_HasOtherRelation).
 
 Commonly-occurring relationships include:[^2]
 
@@ -92,7 +92,7 @@ Express the relationship between a moving image Work and a moving image Variant 
 
 Describe or demonstrate Work-to-Variant relationships through linking to the Work identifier, through the usage of relator terms, or according to the confines of your data structure.
 
-These equate to the HasOtherRelation in the Relationships section of the [EN15907 data model for Works](https://filmstandards.org/fsc/index.php?title=EN_15907_HasVariant).
+These equate to the HasOtherRelation in the Relationships section of the [EN15907 data model for Works](https://web.archive.org/web/20250523013926/https://filmstandards.org/fsc/index.php?title=EN_15907_HasVariant).
 
 
 <a id="sec-moving_image_works_relationships_manifestations"></a>
@@ -101,7 +101,7 @@ Express the relationship between a moving image Work or Variant and a moving ima
 
 Describe or demonstrate Work-to-Manifestation relationships through linking to the Work identifier, through the usage of relator terms, or according to the confines of your data structure.
 
-These equate to the HasManifestation in the Relationships section of the [EN15907 data model](https://filmstandards.org/fsc/index.php?title=EN_15907_HasManifestation).
+These equate to the HasManifestation in the Relationships section of the [EN15907 data model](https://web.archive.org/web/20250523015334/https://filmstandards.org/fsc/index.php?title=EN_15907_HasManifestation).
 
 <a id="sec-manifestations_other_relationships"></a>
 ## Manifestations
@@ -174,7 +174,7 @@ Express the relationship between a moving image Manifestation and a moving image
 
 Here could be listed the unique Item identifiers associated to this Manifestation, noting their “part of “ relationships to the Manifestation in systems using a part/part of hierarchical structuring or linked related association.
 
-This equates to the HasItem in the Relationships section of the [EN15907 data model for Manifestations](https://filmstandards.org/fsc/index.php?title=EN_15907_HasItem).
+This equates to the HasItem in the Relationships section of the [EN15907 data model for Manifestations](https://web.archive.org/web/20250523015816/https://filmstandards.org/fsc/index.php?title=EN_15907_HasItem).
 
 
 <a id="sec-items_other_relationships"></a>

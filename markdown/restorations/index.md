@@ -8,7 +8,7 @@ It is the complex process of returning a moving image to a known, earlier state 
 
 Where the original release may have been heavily cut and censored, or there were multiple released versions, then this may involve re-inserting footage that did not exist in the original release, but was intended by the creator.
 
-For a comprehensive discussion around the ethics of restoration, see the [FIAF Code of Ethics](https://www.fiafnet.org/pages/Community/fiaf-code-of-ethics-revised-2025-en.html#:~:text=1.6%20FIAF%20affiliates%20acknowledge%20the,one%20of%20its%20original%20formats) and further publications created by the [FIAF Technical Commission](https://www.fiafnet.org/pages/E-Resources/Technical-Commission-Resources.html).
+For a comprehensive discussion around the ethics of restoration, see the [FIAF Code of Ethics](https://web.archive.org/web/20260713130509/https://www.fiafnet.org/pages/Community/fiaf-code-of-ethics-revised-2025-en.html#:~:text=1.6%20FIAF%20affiliates%20acknowledge%20the,one%20of%20its%20original%20formats) and further publications created by the [FIAF Technical Commission](https://web.archive.org/web/20261204000613/https://www.fiafnet.org/pages/e-resources/technical-commission-resources.html).
 
 Assess whether a restoration presents an existing version or introduces changes that distinguish another version or Work, following the guidance on [Boundaries between Works and Variants](../boundaries/boundaries_between_works_and_variants/index.md). Restoration alone does not determine whether a new Work or Variant record is needed.
 
@@ -113,4 +113,4 @@ The same data can be collected, grouped and recorded in any system. For example:
 
 If an index card catalogue, or non-relational database, is used then add the information to an existing record for the original film, possibly under a heading of “Restoration version + [date]”. The original source of any new Items for the project should also be recorded. Or else create a new record for the restoration version, and add the details on that, relating it to the original film record using a “See also” reference
 
-[^1]: FIAF, “Restoration,” [Glossary of Technical Terms](https://www.fiafnet.org/pages/E-Resources/Technical-Terms-Full-List.html#R).
+[^1]: FIAF, “Restoration,” [Glossary of Technical Terms](https://web.archive.org/web/20260930125923/https://www.fiafnet.org/pages/E-Resources/Technical-Terms-Full-List.html#R).

@@ -205,7 +205,7 @@ Parallel title).[^20]
 
 - Transliterated title: A title given to designate the Manifestation in
 the alphabet of the institution, following international standards of
-transliteration, such as [ISO 9](https://www.iso.org/standard/3589.html) (not to be confused with the Parallel title).[^21]
+transliteration, such as [ISO 9](https://web.archive.org/web/20261205223718/https://www.iso.org/standard/3589.html) (not to be confused with the Parallel title).[^21]
 
 - Corrected title: A title given in the corrected form by the institution, when it
 is recorded incorrectly in the sources of information, if it is considered to be

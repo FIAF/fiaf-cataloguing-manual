@@ -14,6 +14,7 @@ from urllib.request import urlopen
 
 
 ROOT = Path(__file__).resolve().parents[1]
+print(ROOT)
 URL_PATTERN = re.compile(r"""https?://[^\s<>"\[\]]+""")
 FIELDS = (
     'status', 'source_url', 'archive_url', 'capture_timestamp_utc',

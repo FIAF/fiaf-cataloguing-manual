@@ -54,15 +54,15 @@ Existing standards for describing Entities include:
     
 - ISAAR (CPF): International Standard Archival Authority Record for Corporate Bodies, Persons and Families, 2nd Edition ([https://web.archive.org/web/20130926082855/http://www.ica.org/10203/standards/isaar-cpf-international-standard-archival-authority-record-for-corporate-bodies-persons-and-families-2nd-edition.html](https://web.archive.org/web/20130926082855/http://www.ica.org/10203/standards/isaar-cpf-international-standard-archival-authority-record-for-corporate-bodies-persons-and-families-2nd-edition.html)) - International Council of Archives);
 
-- EFG Metadata Schema & Vocabularies – [3.6 Agent](http://www.efgproject.eu/guidelines_and_standards.php](http://www.efgproject.eu/guidelines_and_standards.php))
+- EFG Metadata Schema & Vocabularies – [3.6 Agent](http://www.efgproject.eu/guidelines_and_standards.php](https://web.archive.org/web/20261011142317/https://efgproject.eu/guidelines_and_standards.php))
 
 Authority files
 
 - VIAF (The Virtual International Authority File)
 
-- [ISNI (International Standard Name Identifier (ISO 27729)](http://www.isni.org/)
+- [ISNI (International Standard Name Identifier (ISO 27729)](https://web.archive.org/web/20261006092547/https://isni.org/)
 
-- [IdREf (Identifiants et Référentiels](http://www.icacds.org.uk/eng/ISAAR(CPF)2ed.pdf)
+- [IdREf (Identifiants et Référentiels](https://web.archive.org/web/20250505032933/https://www.icacds.org.uk/eng/ISAAR(CPF)2ed.pdf)
 
 - Library of Congress Subject Headings (LCSH) and the Library of Congress Genre-Form Thesaurus (LCGFT)
 
@@ -91,7 +91,7 @@ An Item is a particular physical or digital object associated with a Manifestati
 ## Boundaries between entities
 The traditional practice within moving image archives of incorporating variation information into a record enabled this one record to carry within it all the details relative to the differing components of a whole.[^18] Within the framework of the FRBR, LRM and RDA models, and the EN 15907 schema, the work record represents this “one record,” incorporating certain descriptive details, but the placement of the variation information changes. Different editions, versions, or variations are represented by the variant and manifestation entities, and the differences are recorded at the appropriate level or on the particular entity record, or designated in some way as belonging to the specific entity. The treatment of an “information resource” by using the four-tier hierarchy to express the concept allows it to be described and viewed at each of the four levels: for example, a documentary is, simultaneously, a particular copy or component pieces (item(s)), a particular publication (manifestation), a particular edition (variant), and a particular piece of work (work).
 
-It remains essential to users of archival moving image material that information describing the original work and information describing the item in hand are presented in a manner that clearly delineates this relationship. The relationship in library terms is described as the concept of “edition” and it includes any changes in content or changes in carrier. Separate editions of printed library material are catalogued separately, and usually no attempt is made to determine whether edition statements always indicate major changes in content.[^19] “Publication,” in the context of a moving image archive, is used interchangeably with “distribution” and means “making the resource available.”[^20] For moving image materials, the terms most analogous to this concept of edition are “versions with major changes” and “variations with minor changes.”[^21] ([see](http://www.fiafnet.org/images/tinyUpload/E-Resources/Commission-And-PIP-Resources/CDC-resources/FIAF_Cat_Rules.pdf).
+It remains essential to users of archival moving image material that information describing the original work and information describing the item in hand are presented in a manner that clearly delineates this relationship. The relationship in library terms is described as the concept of “edition” and it includes any changes in content or changes in carrier. Separate editions of printed library material are catalogued separately, and usually no attempt is made to determine whether edition statements always indicate major changes in content.[^19] “Publication,” in the context of a moving image archive, is used interchangeably with “distribution” and means “making the resource available.”[^20] For moving image materials, the terms most analogous to this concept of edition are “versions with major changes” and “variations with minor changes.”[^21] ([see](https://web.archive.org/web/20261202163544/https://www.fiafnet.org/images/tinyUpload/E-Resources/Commission-And-PIP-Resources/CDC-resources/FIAF_Cat_Rules.pdf).
 
 In moving image archives, both the occurrence of a change in the content and the extent of the change are important. In most cases, for moving image materials, the changes in content are a function of some form of editing.
 
@@ -155,8 +155,8 @@ Here are three examples of mapping EN 15907 to different library standards, crea
 [^3]: The other two conceptual models are FRAD (Functional Requirements for Authority Data), [https://web.archive.org/web/20200907170311/https://www.ifla.org/node/7923](https://web.archive.org/web/20200907170311/https://www.ifla.org/node/7923) and FRSAD Functional Requirements for Subject Authority Data, [https://web.archive.org/web/20200726052520/https://www.ifla.org/node/1297](https://web.archive.org/web/20200726052520/https://www.ifla.org/node/1297).
 [^4]: FRBR Final Reports, p. 3.
 [^5]: RDA 0.0 and 0.1, p. 0-1.
-[^6]: [https://tech.ebu.ch/MetadataEbuCore](https://tech.ebu.ch/MetadataEbuCore)
-[^7]: [http://pbcore.org/](http://pbcore.org/)
+[^6]: [https://tech.ebu.ch/MetadataEbuCore](https://web.archive.org/web/20230315002331/https://tech.ebu.ch/MetadataEbuCore)
+[^7]: [http://pbcore.org/](https://web.archive.org/web/20261213143404/http://pbcore.org/)
 [^9]: FRBR Final Report, pp. 12-16; Taylor, p. 4.
 [^10]: Yee. “The Concept of Work for Moving Image Materials, p. 33.
 [^11]: EN 15907, 4.1.1, p. 8.
