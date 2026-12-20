@@ -17,6 +17,8 @@ A Work may have relationships with the following:
 - [Subject(s)/Genre(s)/Form(s)](../../works/elements_of_a_work_variant/index.md#sec-subject_genre_form_terms)
 - [Other Relationships](../../other-relationships/other_relationships_for_works_variants_manifestations_items/index.md#sec-work_variant_other_relationship_types)
 
+It may also have a relationship with other Works.  
+
 
 [^1]: EN 15907 5.2 Event
 [^2]: EN 15907 8.1 Relationships. General
