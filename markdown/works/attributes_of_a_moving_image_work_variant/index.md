@@ -118,9 +118,9 @@ These titles should then be linked to the collection-level description in either
 
 - Aggregate compilation videos/DVDs that are collections of individual works existing as entities in their own right, e.g. "Portrait of a miner" is a DVD of various Mining review shorts which had their own individual release as complete entities or works.
 
-  "Portrait of a miner" would be created as the work title, with the description level of Collection.
+  "Portrait of a miner" could be created as the work title, with the description level of Collection.
 
-  Each of the Mining review Works used in Portrait of a miner would then be linked to it and assigned a “contained in” relationship (see [Modelling Aggregates](../../aggregates/modelling_aggregates/index.md#sec-modelling_aggregates)).
+  Each of the Mining review Works used in Portrait of a miner could then be linked to it and assigned a “contained in” relationship (see [Modelling Aggregates](../../aggregates/modelling_aggregates/index.md#sec-modelling_aggregates)).
 
 Provide a list of the compiled works contained in the Collections Work in its Synopsis or Summary field.
 
