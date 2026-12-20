@@ -12,7 +12,7 @@ Examples of using “Type” include the Identifier, Title, Date, and Descriptio
 ## Variant Identifier
 Create an unambiguous reference to the Variant using a unique identifier and indicate the type of identifier.
 The identifier should be a numerical or alphanumerical reference.
-This identifier is for the content of the Work, not for a specific Item.
+This identifier is for the content of the Work variant, not for a specific Item.
 Work, Manifestations and Items have their own Identifiers, discussed in other sections.
 This Work Identifier is shared by all Variants, Manifestations and Items associated to the Work.
 
