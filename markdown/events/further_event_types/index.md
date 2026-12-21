@@ -186,7 +186,7 @@ Any further information about the event either in plain textual form, or as an i
 
 !!! example "Example"  
     Brideshead Revisited (United Kingdom/United States of America/Italy/Morocco, 2008. Julian Jarrold)  
-    Location shooting. 2007/06-04 to 2007/08/20  
+    Location shooting. 2007/06/04 to 2007/08/20  
     Location:  
     Oxford (England)   
     London (England)   
