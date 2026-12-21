@@ -151,6 +151,8 @@ Here are three examples of mapping EN 15907 to different library standards, crea
 - ["Los Olvidados"](/files/Los olvidados (Film-WMI-EnglishMetadata).xlsx) by Luis Buñuel. Example of film manifestation at Work/Manifestation/Item levels (mapping with MARC21 Bibliographic)    
 - ["Pinocchio"](/files/Mapping of CEN 15907 to library standards (RDA, ISBD, FIAF-MICM, MARC) by Circe Sanchez (FIAF CDC).xlsx) by Guillermo del Toro. Example of digital manifestation at Work/Variant/Manifestation/Item levels (mapping with MARC21 Bibliographic)    
 - ["Guten Tag, Ramón"](/files/Pinocchio (Digital-Variant-EnglishMetadata).xlsx) by Jorge Ramírez Suárez. Example of mapping CEN 15907 to RDA, ISBD, FIAF-MICM, MARC)
+- ["El Sombrerón"](/files/El Sombrerón_OVMI_Film&Digital.pptx)
+- ["El Sombrerón"](/files/El Sombrerón_OVMI_Film&Digital.xlsx)
 
 [^3]: The other two conceptual models are FRAD (Functional Requirements for Authority Data), [https://web.archive.org/web/20200907170311/https://www.ifla.org/node/7923](https://web.archive.org/web/20200907170311/https://www.ifla.org/node/7923) and FRSAD Functional Requirements for Subject Authority Data, [https://web.archive.org/web/20200726052520/https://www.ifla.org/node/1297](https://web.archive.org/web/20200726052520/https://www.ifla.org/node/1297).
 [^4]: FRBR Final Reports, p. 3.
